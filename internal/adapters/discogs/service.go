@@ -14,6 +14,7 @@ import (
 )
 
 var ErrUnauthorized = errors.New("discogs unauthorized error")
+var ErrNotFound = errors.New("discogs not found error")
 var ErrUnexpectedStatus = errors.New("discogs unexpected status error")
 var ErrRequest = errors.New("discogs request error")
 var ErrResponse = errors.New("discogs response error")
@@ -77,6 +78,10 @@ func doRequest(ctx context.Context, client httpClient.HTTPClient, url string) (e
 
 	if resp.StatusCode == http.StatusUnauthorized {
 		return nil, errors.Wrap(ErrUnauthorized, "private resource")
+	}
+
+	if resp.StatusCode == http.StatusNotFound {
+		return nil, errors.Wrap(ErrNotFound, url)
 	}
 
 	if resp.StatusCode != http.StatusOK {

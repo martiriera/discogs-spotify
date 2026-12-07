@@ -4,6 +4,7 @@ import (
 	"context"
 	"crypto/rand"
 	"encoding/base64"
+	"fmt"
 
 	"github.com/gin-gonic/gin"
 
@@ -17,12 +18,17 @@ import (
 
 var oauthState, _ = generateRandomState()
 
+// Callback errors caused by the request itself rather than by the server.
+var (
+	ErrNoCode                     = errors.New("spotify: no code in callback")
+	ErrRedirectStateParamMismatch = errors.New("spotify: redirect state parameter doesn't match")
+	// ErrErrorInCallback wraps the `error` query parameter Spotify sends, e.g. access_denied.
+	ErrErrorInCallback = errors.New("spotify: error in callback")
+)
+
 const (
-	ErrNoCode                     = "spotify: no code in callback"
-	ErrRedirectStateParamMismatch = "spotify: redirect state parameter doesn't match"
-	ErrErrorInCallback            = "spotify: error in callback"
-	ErrExchangingCode             = "spotify: error exchanging code"
-	ErrSavingSession              = "spotify: error saving session"
+	ErrExchangingCode = "spotify: error exchanging code"
+	ErrSavingSession  = "spotify: error saving session"
 
 	randomStateLength = 16
 )
@@ -73,7 +79,7 @@ func (o *SpotifyAuthenticate) GetAuthURL() string {
 
 func (o *SpotifyAuthenticate) GenerateToken(ctx context.Context, code string) (*oauth2.Token, error) {
 	if code == "" {
-		return nil, errors.New(ErrNoCode)
+		return nil, ErrNoCode
 	}
 
 	token, err := o.config.Exchange(ctx, code)
@@ -86,15 +92,15 @@ func (o *SpotifyAuthenticate) GenerateToken(ctx context.Context, code string) (*
 func (o *SpotifyAuthenticate) GenerateTokenFromGin(ctx *gin.Context) (*oauth2.Token, error) {
 	values := ctx.Request.URL.Query()
 	if err := values.Get("error"); err != "" {
-		return nil, errors.Wrap(errors.New(err), ErrErrorInCallback)
+		return nil, fmt.Errorf("%w: %s", ErrErrorInCallback, err)
 	}
 	code := values.Get("code")
 	if code == "" {
-		return nil, errors.New(ErrNoCode)
+		return nil, ErrNoCode
 	}
 	actualState := values.Get("state")
 	if actualState != o.oauthState {
-		return nil, errors.New(ErrRedirectStateParamMismatch)
+		return nil, ErrRedirectStateParamMismatch
 	}
 
 	return o.GenerateToken(ctx, code)
