@@ -8,6 +8,7 @@ import (
 	"io"
 	"net/http"
 	"net/url"
+	"slices"
 	"strings"
 
 	httpClient "github.com/martiriera/discogs-spotify/internal/adapters/client"
@@ -27,7 +28,13 @@ type HTTPService struct {
 	contextProvider ports.ContextPort
 }
 
-const basePath = "https://api.spotify.com/v1"
+const (
+	basePath = "https://api.spotify.com/v1"
+
+	// Spotify Web API limits per request.
+	maxAlbumsPerGet = 20
+	maxTracksPerAdd = 100
+)
 
 func NewHTTPService(client httpClient.HTTPClient, contextProvider ports.ContextPort) *HTTPService {
 	return &HTTPService{
@@ -103,40 +110,32 @@ func (s *HTTPService) CreatePlaylist(ctx context.Context, name, description stri
 	}, nil
 }
 
+// AddToPlaylist appends any number of track URIs to the playlist, splitting
+// them into requests of at most maxTracksPerAdd.
 func (s *HTTPService) AddToPlaylist(ctx context.Context, playlistID string, uris []string) error {
 	route := fmt.Sprintf("%s/playlists/%s/tracks", basePath, playlistID)
 
-	reqBody := map[string]any{
-		"uris": uris,
-	}
-
-	jsonBody, err := json.Marshal(reqBody)
-	if err != nil {
-		return errorWrapper.Wrap(err, "error marshaling request body")
-	}
-
-	_, err = doRequest[map[string]any](ctx, s, http.MethodPost, route, bytes.NewBuffer(jsonBody))
-	return err
-}
-
-func (s *HTTPService) GetAlbumsTrackUris(ctx context.Context, albums []string) ([]string, error) {
-	if len(albums) == 0 {
-		return []string{}, nil
-	}
-
-	// Spotify API allows a maximum of 20 IDs per request
-	batchSize := 20
-	var allTrackURIs []string
-
-	for i := 0; i < len(albums); i += batchSize {
-		end := i + batchSize
-		if end > len(albums) {
-			end = len(albums)
+	for batch := range slices.Chunk(uris, maxTracksPerAdd) {
+		jsonBody, err := json.Marshal(map[string]any{"uris": batch})
+		if err != nil {
+			return errorWrapper.Wrap(err, "error marshaling request body")
 		}
 
-		batch := albums[i:end]
-		ids := strings.Join(batch, ",")
-		route := fmt.Sprintf("%s/albums?ids=%s", basePath, ids)
+		if _, err := doRequest[map[string]any](ctx, s, http.MethodPost, route, bytes.NewBuffer(jsonBody)); err != nil {
+			return err
+		}
+	}
+
+	return nil
+}
+
+// GetAlbumsTrackUris returns the track URIs of any number of albums, splitting
+// them into requests of at most maxAlbumsPerGet.
+func (s *HTTPService) GetAlbumsTrackUris(ctx context.Context, albums []string) ([]string, error) {
+	allTrackURIs := []string{}
+
+	for batch := range slices.Chunk(albums, maxAlbumsPerGet) {
+		route := fmt.Sprintf("%s/albums?ids=%s", basePath, strings.Join(batch, ","))
 
 		resp, err := doRequest[entities.SpotifyAlbumsResponse](ctx, s, http.MethodGet, route, nil)
 		if err != nil {
