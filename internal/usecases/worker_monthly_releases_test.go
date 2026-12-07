@@ -304,9 +304,9 @@ func TestFilterByMonth_PopulatesFields(t *testing.T) {
 	}
 }
 
-// --- getMatchingAlbumItem ---
+// --- matchAlbum ---
 
-func TestGetMatchingAlbumItem(t *testing.T) {
+func TestMatchAlbum(t *testing.T) {
 	albums := entities.MotherSpotifyAlbums()
 
 	tests := []struct {
@@ -338,7 +338,7 @@ func TestGetMatchingAlbumItem(t *testing.T) {
 
 	for _, tc := range tests {
 		t.Run(tc.name, func(t *testing.T) {
-			got := getMatchingAlbumItem(tc.album, tc.candidates)
+			got := matchAlbum(tc.album, tc.candidates)
 			if tc.wantNil {
 				if got != nil {
 					t.Errorf("expected nil, got %+v", got)

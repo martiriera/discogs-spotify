@@ -49,6 +49,19 @@ func TestPlaylistController(t *testing.T) {
 		}
 	})
 
+	t.Run("returns error when spotify search fails", func(t *testing.T) {
+		discogsServiceMock := &discogs.ServiceMock{
+			Response: entities.MotherTwoDiscogsAlbums(),
+		}
+		controller := NewPlaylistController(discogsServiceMock, &errorSpotifyMock{})
+		ctx := util.NewTestContextWithToken(session.SpotifyTokenKey, &oauth2.Token{AccessToken: testAccessToken})
+
+		_, err := controller.CreatePlaylist(ctx, "https://www.discogs.com/user/digger/collection")
+		if err == nil {
+			t.Fatal("expected error when spotify search fails, got nil (an empty playlist was created)")
+		}
+	})
+
 	t.Run("filter duplicates and not founds", func(t *testing.T) {
 		discogsServiceMock := &discogs.ServiceMock{}
 		spotifyServiceMock := &spotify.ServiceMock{}
