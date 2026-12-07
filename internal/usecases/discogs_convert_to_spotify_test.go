@@ -68,8 +68,8 @@ func TestGetSpotifyAlbumIDsWaitsForInFlightSearchesOnCancel(t *testing.T) {
 	cancel()
 
 	select {
-	case <-done:
-		t.Fatal("returned while a search was still in flight")
+	case err := <-done:
+		t.Fatalf("returned (err: %v) while a search was still in flight", err)
 	case <-time.After(300 * time.Millisecond):
 	}
 
