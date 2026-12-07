@@ -7,7 +7,6 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/pkg/errors"
 
-	"github.com/martiriera/discogs-spotify/internal/adapters/discogs"
 	"github.com/martiriera/discogs-spotify/internal/adapters/spotify"
 	errorWrapper "github.com/martiriera/discogs-spotify/internal/core/errors"
 	"github.com/martiriera/discogs-spotify/internal/core/ports"
@@ -47,14 +46,14 @@ func (router *APIRouter) handleMain(ctx *gin.Context) {
 		router.handleHome(ctx)
 	} else {
 		if err := router.template.ExecuteTemplate(ctx.Writer, "index.html", nil); err != nil {
-			handleError(ctx, err, http.StatusInternalServerError)
+			handleError(ctx, err)
 		}
 	}
 }
 
 func (router *APIRouter) handleHome(ctx *gin.Context) {
 	if err := router.template.ExecuteTemplate(ctx.Writer, "home.html", nil); err != nil {
-		handleError(ctx, err, http.StatusInternalServerError)
+		handleError(ctx, err)
 	}
 }
 
@@ -62,22 +61,17 @@ func (router *APIRouter) handlePlaylistCreate(ctx *gin.Context) {
 	username := ctx.PostForm("discogs_url")
 
 	if username == "" {
-		handleError(ctx, errorWrapper.ErrInvalidInput, http.StatusBadRequest)
+		handleError(ctx, errorWrapper.ErrInvalidInput)
 		return
 	}
 
 	pl, err := router.playlistController.CreatePlaylist(ctx, username)
 	if err != nil {
-		switch {
-		case errors.Is(err, discogs.ErrUnauthorized):
-			handleError(ctx, err, http.StatusUnauthorized)
-		case errors.Is(err, usecases.ErrInvalidDiscogsURL):
-			handleError(ctx, err, http.StatusBadRequest)
-		case errors.Is(err, spotify.ErrSpotifyUnauthorized):
-			ctx.Redirect(http.StatusTemporaryRedirect, "/auth/login")
-		default:
-			handleError(ctx, errorWrapper.ErrInternal, http.StatusInternalServerError)
+		if errors.Is(err, spotify.ErrSpotifyUnauthorized) {
+			redirectToLogin(ctx)
+			return
 		}
+		handleError(ctx, err)
 		return
 	}
 
