@@ -16,6 +16,7 @@ type ServiceMock struct {
 	SearchAlbumResponses [][]entities.SpotifyAlbumItem
 	CalledCount          int
 	SleepMillis          int
+	AddToPlaylistCalls   [][]string
 }
 
 func (m *ServiceMock) SearchAlbum(_ context.Context, _ entities.Album) ([]entities.SpotifyAlbumItem, error) {
@@ -38,8 +39,9 @@ func (*ServiceMock) CreatePlaylist(_ context.Context, _, _ string) (entities.Spo
 	return entities.SpotifyPlaylist{ID: mockPlaylistID, URL: mockPlaylistURL}, nil
 }
 
-func (m *ServiceMock) AddToPlaylist(_ context.Context, _ string, _ []string) error {
+func (m *ServiceMock) AddToPlaylist(_ context.Context, _ string, uris []string) error {
 	m.CalledCount++
+	m.AddToPlaylistCalls = append(m.AddToPlaylistCalls, uris)
 	return nil
 }
 

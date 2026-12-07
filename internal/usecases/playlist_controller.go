@@ -52,14 +52,11 @@ func (c *Controller) CreatePlaylist(ctx context.Context, discogsURL string) (*en
 	albumIDs = c.filterValidUnique(albumIDs)
 
 	// create playlist
-	err = c.builder.AppendAlbumsTracks(ctx, albumIDs)
-	if err != nil {
-		return nil, errors.Wrap(err, "error adding albums to playlist builder")
-	}
-	playlist, err := c.builder.CreateAndPopulate(
+	playlist, err := c.builder.Create(
 		ctx,
 		"Discogs "+cases.Title(language.English).String(parsedDiscogsURL.Type.String())+" by "+parsedDiscogsURL.ID,
 		"Created from: "+discogsURL,
+		albumIDs,
 	)
 	if err != nil {
 		return nil, errors.Wrap(err, "error creating and populating playlist")

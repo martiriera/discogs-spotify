@@ -49,6 +49,38 @@ func TestPlaylistController(t *testing.T) {
 		}
 	})
 
+	t.Run("does not leak tracks between playlists", func(t *testing.T) {
+		discogsServiceMock := &discogs.ServiceMock{
+			Response: entities.MotherTwoDiscogsAlbums(),
+		}
+		spotifyServiceMock := &spotify.ServiceMock{}
+		controller := NewPlaylistController(discogsServiceMock, spotifyServiceMock)
+		ctx := util.NewTestContextWithToken(session.SpotifyTokenKey, &oauth2.Token{AccessToken: testAccessToken})
+
+		for run := 1; run <= 2; run++ {
+			spotifyServiceMock.CalledCount = 0
+			spotifyServiceMock.AddToPlaylistCalls = nil
+			spotifyServiceMock.SearchAlbumResponses = [][]entities.SpotifyAlbumItem{
+				entities.MotherSpotifyAlbums()[0:2],
+				entities.MotherSpotifyAlbums()[2:4],
+			}
+
+			_, err := controller.CreatePlaylist(ctx, "https://www.discogs.com/user/digger/collection")
+			if err != nil {
+				t.Fatalf("run %d: did not expect error, got %v", run, err)
+			}
+
+			added := 0
+			for _, call := range spotifyServiceMock.AddToPlaylistCalls {
+				added += len(call)
+			}
+			// ServiceMock.GetAlbumsTrackUris returns 2 tracks for the single album batch
+			if added != 2 {
+				t.Errorf("run %d: added %d tracks to playlist, want 2", run, added)
+			}
+		}
+	})
+
 	t.Run("filter duplicates and not founds", func(t *testing.T) {
 		discogsServiceMock := &discogs.ServiceMock{}
 		spotifyServiceMock := &spotify.ServiceMock{}
