@@ -77,6 +77,7 @@ func (w *WorkerMonthlyReleases) searchSpotifyAlbums(
 		album := getAlbumFromRelease(&release)
 		select {
 		case <-ctx.Done():
+			wg.Wait() // in-flight searches still use ctx; don't return before they finish
 			return nil, ctx.Err()
 		case <-rateLimiter:
 			wg.Add(1)

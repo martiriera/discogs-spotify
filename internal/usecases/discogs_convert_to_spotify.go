@@ -36,6 +36,7 @@ func (c *DiscogsConvertToSpotify) getSpotifyAlbumIDs(ctx context.Context, releas
 		album := getAlbumFromRelease(&release)
 		select {
 		case <-ctx.Done():
+			wg.Wait() // in-flight searches still use ctx; don't return before they finish
 			return nil, ctx.Err()
 		case <-rateLimiter:
 			wg.Add(1)
