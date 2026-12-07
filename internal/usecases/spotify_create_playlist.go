@@ -11,7 +11,6 @@ import (
 
 type SpotifyCreatePlaylist struct {
 	spotifyService ports.SpotifyPort
-	tracks         []string
 }
 
 func NewSpotifyCreatePlaylist(spotifyService ports.SpotifyPort) *SpotifyCreatePlaylist {
@@ -20,21 +19,22 @@ func NewSpotifyCreatePlaylist(spotifyService ports.SpotifyPort) *SpotifyCreatePl
 	}
 }
 
-func (u *SpotifyCreatePlaylist) AppendAlbumsTracks(ctx context.Context, albums []string) error {
-	trackUris, err := u.getSpotifyTrackUris(ctx, albums)
+// Create builds a private playlist with every track of the given albums.
+// It holds no state between calls, so one instance is safe to share across requests.
+func (u *SpotifyCreatePlaylist) Create(
+	ctx context.Context,
+	name, description string,
+	albumIDs []string,
+) (*entities.SpotifyPlaylist, error) {
+	trackUris, err := u.getSpotifyTrackUris(ctx, albumIDs)
 	if err != nil {
-		return err
+		return nil, err
 	}
-	u.tracks = append(u.tracks, trackUris...)
-	return nil
-}
-
-func (u *SpotifyCreatePlaylist) CreateAndPopulate(ctx context.Context, name, description string) (*entities.SpotifyPlaylist, error) {
 	playlist, err := u.spotifyService.CreatePlaylist(ctx, name, description)
 	if err != nil {
 		return nil, errors.Wrap(err, "error creating playlist")
 	}
-	err = u.addToSpotifyPlaylist(ctx, playlist.ID, u.tracks)
+	err = u.addToSpotifyPlaylist(ctx, playlist.ID, trackUris)
 	if err != nil {
 		return nil, errors.Wrap(err, "error adding to playlist")
 	}
