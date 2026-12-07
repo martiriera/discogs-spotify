@@ -2,6 +2,7 @@ package usecases
 
 import (
 	"context"
+	stderrors "errors"
 	"fmt"
 	"strings"
 	"sync"
@@ -20,7 +21,8 @@ const (
 // matchSpotifyAlbums searches Spotify for every release and returns the albums
 // that match it. Releases without a match are left out. Searches run
 // concurrently, started at most once per spotifyAPIRateLimit. Any search error
-// fails the whole call. Result order is not guaranteed.
+// fails the whole call; the returned error wraps every search error, so
+// errors.Is works on it. Result order is not guaranteed.
 func matchSpotifyAlbums(
 	ctx context.Context,
 	spotifyService ports.SpotifyPort,
@@ -72,7 +74,7 @@ func matchSpotifyAlbums(
 	}
 
 	if len(errs) > 0 {
-		return nil, fmt.Errorf("encountered errors during spotify search: %v", errs)
+		return nil, fmt.Errorf("encountered errors during spotify search: %w", stderrors.Join(errs...))
 	}
 
 	return items, nil

@@ -11,8 +11,10 @@ import (
 	"github.com/martiriera/discogs-spotify/internal/core/entities"
 )
 
-// errorSpotifyMock returns an error on SearchAlbum calls.
-type errorSpotifyMock struct{}
+// errorSpotifyMock returns an error on SearchAlbum calls: err if set, a generic one otherwise.
+type errorSpotifyMock struct {
+	err error
+}
 
 const (
 	workerTestArtist     = "Test Artist"
@@ -22,7 +24,10 @@ const (
 	workerMiloAlbum      = "Milo Goes to College"
 )
 
-func (*errorSpotifyMock) SearchAlbum(_ context.Context, _ entities.Album) ([]entities.SpotifyAlbumItem, error) {
+func (m *errorSpotifyMock) SearchAlbum(_ context.Context, _ entities.Album) ([]entities.SpotifyAlbumItem, error) {
+	if m.err != nil {
+		return nil, m.err
+	}
 	return nil, errors.New("spotify unavailable")
 }
 func (*errorSpotifyMock) GetUserID(_ context.Context) (string, error) { return "", nil }

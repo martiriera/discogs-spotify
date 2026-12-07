@@ -1,6 +1,7 @@
 package usecases
 
 import (
+	"errors"
 	"reflect"
 	"testing"
 
@@ -59,6 +60,20 @@ func TestPlaylistController(t *testing.T) {
 		_, err := controller.CreatePlaylist(ctx, "https://www.discogs.com/user/digger/collection")
 		if err == nil {
 			t.Fatal("expected error when spotify search fails, got nil (an empty playlist was created)")
+		}
+	})
+
+	t.Run("keeps spotify unauthorized error identifiable", func(t *testing.T) {
+		discogsServiceMock := &discogs.ServiceMock{
+			Response: entities.MotherTwoDiscogsAlbums(),
+		}
+		controller := NewPlaylistController(discogsServiceMock, &errorSpotifyMock{err: spotify.ErrSpotifyUnauthorized})
+		ctx := util.NewTestContextWithToken(session.SpotifyTokenKey, &oauth2.Token{AccessToken: testAccessToken})
+
+		_, err := controller.CreatePlaylist(ctx, "https://www.discogs.com/user/digger/collection")
+		// the API router redirects to login only when it can identify this error
+		if !errors.Is(err, spotify.ErrSpotifyUnauthorized) {
+			t.Errorf("got %v, want error wrapping %v", err, spotify.ErrSpotifyUnauthorized)
 		}
 	})
 
