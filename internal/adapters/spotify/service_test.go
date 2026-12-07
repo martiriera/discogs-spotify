@@ -3,10 +3,13 @@ package spotify
 import (
 	"bytes"
 	"context"
+	"encoding/json"
 	"errors"
 	"io"
 	"net/http"
 	"reflect"
+	"strconv"
+	"strings"
 	"testing"
 
 	"github.com/martiriera/discogs-spotify/internal/core/entities"
@@ -26,11 +29,13 @@ const (
 
 type StubSpotifyHTTPClient struct {
 	Responses []*http.Response
+	Requests  []*http.Request
 	index     int
 	Error     error
 }
 
-func (s *StubSpotifyHTTPClient) Do(_ *http.Request) (*http.Response, error) {
+func (s *StubSpotifyHTTPClient) Do(req *http.Request) (*http.Response, error) {
+	s.Requests = append(s.Requests, req)
 	if s.index >= len(s.Responses) {
 		return nil, s.Error
 	}
@@ -336,6 +341,95 @@ func TestGetAlbumsTrackUris(t *testing.T) {
 	}
 	if len(uris) != 5 {
 		t.Errorf("got %d uris, want 5", len(uris))
+	}
+}
+
+func okResponses(n int, body string) []*http.Response {
+	responses := make([]*http.Response, n)
+	for i := range responses {
+		responses[i] = &http.Response{
+			StatusCode: http.StatusCreated,
+			Body:       io.NopCloser(bytes.NewBufferString(body)),
+		}
+	}
+	return responses
+}
+
+func TestAddToPlaylistBatches(t *testing.T) {
+	ctx := util.NewTestContextWithToken(session.SpotifyTokenKey, &oauth2.Token{AccessToken: testAccessToken})
+
+	tcs := []struct {
+		name          string
+		uris          int
+		wantBatchLens []int
+	}{
+		{name: "no uris sends no request", uris: 0, wantBatchLens: []int{}},
+		{name: "fits in one request", uris: 100, wantBatchLens: []int{100}},
+		{name: "splits in batches of 100", uris: 205, wantBatchLens: []int{100, 100, 5}},
+	}
+
+	for _, tc := range tcs {
+		t.Run(tc.name, func(t *testing.T) {
+			//nolint:bodyclose // stub responses are closed by the service under test
+			stubClient := &StubSpotifyHTTPClient{Responses: okResponses(len(tc.wantBatchLens), `{"snapshot_id": "x"}`)}
+			contextProvider := NewMockContextProvider(&oauth2.Token{AccessToken: testAccessToken}, "wizzler")
+			service := NewHTTPService(stubClient, contextProvider)
+
+			uris := make([]string, tc.uris)
+			for i := range uris {
+				uris[i] = "spotify:track:" + strconv.Itoa(i)
+			}
+
+			if err := service.AddToPlaylist(ctx, spotifyPlaylistID, uris); err != nil {
+				t.Fatalf("did not expect error, got %v", err)
+			}
+
+			gotBatchLens := []int{}
+			for _, req := range stubClient.Requests {
+				var body struct {
+					URIs []string `json:"uris"`
+				}
+				if err := json.NewDecoder(req.Body).Decode(&body); err != nil {
+					t.Fatalf("decoding request body: %v", err)
+				}
+				gotBatchLens = append(gotBatchLens, len(body.URIs))
+			}
+			if !reflect.DeepEqual(gotBatchLens, tc.wantBatchLens) {
+				t.Errorf("got batches %v, want %v", gotBatchLens, tc.wantBatchLens)
+			}
+		})
+	}
+}
+
+func TestGetAlbumsTrackUrisBatches(t *testing.T) {
+	ctx := util.NewTestContextWithToken(session.SpotifyTokenKey, &oauth2.Token{AccessToken: testAccessToken})
+	body := `{"albums": [{"tracks": {"items": [{"uri": "spotify:track:1"}]}}]}`
+	stubClient := &StubSpotifyHTTPClient{Responses: []*http.Response{
+		{StatusCode: http.StatusOK, Body: io.NopCloser(bytes.NewBufferString(body))},
+		{StatusCode: http.StatusOK, Body: io.NopCloser(bytes.NewBufferString(body))},
+	}}
+	contextProvider := NewMockContextProvider(&oauth2.Token{AccessToken: testAccessToken}, "wizzler")
+	service := NewHTTPService(stubClient, contextProvider)
+
+	albums := make([]string, 25)
+	for i := range albums {
+		albums[i] = strconv.Itoa(i)
+	}
+
+	uris, err := service.GetAlbumsTrackUris(ctx, albums)
+	if err != nil {
+		t.Fatalf("did not expect error, got %v", err)
+	}
+
+	gotBatchLens := []int{}
+	for _, req := range stubClient.Requests {
+		gotBatchLens = append(gotBatchLens, len(strings.Split(req.URL.Query().Get("ids"), ",")))
+	}
+	if !reflect.DeepEqual(gotBatchLens, []int{20, 5}) {
+		t.Errorf("got batches %v, want [20 5]", gotBatchLens)
+	}
+	if len(uris) != 2 {
+		t.Errorf("got %d uris, want 2", len(uris))
 	}
 }
 
