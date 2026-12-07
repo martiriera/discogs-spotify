@@ -50,6 +50,26 @@ func TestPlaylistController(t *testing.T) {
 		}
 	})
 
+	t.Run("filter duplicates and not founds", func(t *testing.T) {
+		discogsServiceMock := &discogs.ServiceMock{}
+		spotifyServiceMock := &spotify.ServiceMock{}
+		uris := []string{spotifyAlbumURI1, spotifyAlbumURI1, "spotify:album:2", "", "spotify:album:3"}
+
+		controller := NewPlaylistController(discogsServiceMock, spotifyServiceMock)
+		filteredUris := controller.filterValidUnique(uris)
+
+		if len(filteredUris) != 3 {
+			t.Errorf("got %d uris, want 3", len(filteredUris))
+		}
+
+		expectedUris := []string{spotifyAlbumURI1, "spotify:album:2", "spotify:album:3"}
+		if !reflect.DeepEqual(filteredUris, expectedUris) {
+			t.Errorf("got %v, want %v", filteredUris, expectedUris)
+		}
+	})
+}
+
+func TestPlaylistControllerSpotifySearchErrors(t *testing.T) {
 	t.Run("returns error when spotify search fails", func(t *testing.T) {
 		discogsServiceMock := &discogs.ServiceMock{
 			Response: entities.MotherTwoDiscogsAlbums(),
@@ -74,24 +94,6 @@ func TestPlaylistController(t *testing.T) {
 		// the API router redirects to login only when it can identify this error
 		if !errors.Is(err, spotify.ErrSpotifyUnauthorized) {
 			t.Errorf("got %v, want error wrapping %v", err, spotify.ErrSpotifyUnauthorized)
-		}
-	})
-
-	t.Run("filter duplicates and not founds", func(t *testing.T) {
-		discogsServiceMock := &discogs.ServiceMock{}
-		spotifyServiceMock := &spotify.ServiceMock{}
-		uris := []string{spotifyAlbumURI1, spotifyAlbumURI1, "spotify:album:2", "", "spotify:album:3"}
-
-		controller := NewPlaylistController(discogsServiceMock, spotifyServiceMock)
-		filteredUris := controller.filterValidUnique(uris)
-
-		if len(filteredUris) != 3 {
-			t.Errorf("got %d uris, want 3", len(filteredUris))
-		}
-
-		expectedUris := []string{spotifyAlbumURI1, "spotify:album:2", "spotify:album:3"}
-		if !reflect.DeepEqual(filteredUris, expectedUris) {
-			t.Errorf("got %v, want %v", filteredUris, expectedUris)
 		}
 	})
 }
