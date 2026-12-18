@@ -42,7 +42,7 @@ func main() {
 func run(ctx context.Context, cfg *config.WorkerConfig) error {
 	factory := client.NewHTTPClientFactory()
 
-	discogsClient := factory.CreateDiscogsClient(cfg.HTTP.DiscogsTimeout, cfg.HTTP.RetryAttempts, cfg.HTTP.RetryDelay)
+	discogsClient := factory.CreateDiscogsClient(cfg.HTTP.DiscogsTimeout, cfg.HTTP.RetryAttempts, cfg.HTTP.RetryDelay, cfg.HTTP.DiscogsToken)
 	spotifyClient := factory.CreateSpotifyClient(cfg.HTTP.SpotifyTimeout, cfg.HTTP.RetryAttempts, cfg.HTTP.RetryDelay)
 
 	discogsService := discogs.NewHTTPService(discogsClient)

@@ -26,7 +26,12 @@ func (*HTTPClientFactory) CreateClient(timeout time.Duration, retryAttempts int,
 	return retryClient.StandardClient()
 }
 
-func (f *HTTPClientFactory) CreateDiscogsClient(timeout time.Duration, retryAttempts int, retryDelay time.Duration) HTTPClient {
+// CreateDiscogsClient returns a client for the Discogs API. Discogs requires
+// authentication on every endpoint, so token (a personal access token) is
+// sent on each request when set.
+func (f *HTTPClientFactory) CreateDiscogsClient(
+	timeout time.Duration, retryAttempts int, retryDelay time.Duration, token string,
+) HTTPClient {
 	client := f.CreateClient(timeout, retryAttempts, retryDelay)
 
 	transport := client.(*http.Client).Transport
@@ -34,9 +39,10 @@ func (f *HTTPClientFactory) CreateDiscogsClient(timeout time.Duration, retryAtte
 		transport = http.DefaultTransport
 	}
 
-	client.(*http.Client).Transport = &userAgentTransport{
+	client.(*http.Client).Transport = &discogsTransport{
 		base:      transport,
 		userAgent: "DiscogsSpotify/1.0",
+		token:     token,
 	}
 
 	return client
@@ -48,14 +54,20 @@ func (f *HTTPClientFactory) CreateSpotifyClient(timeout time.Duration, retryAtte
 	return client
 }
 
-// userAgentTransport is a custom transport that adds a User-Agent header
-type userAgentTransport struct {
+// discogsTransport adds the User-Agent and, when a token is set, the
+// Authorization header that the Discogs API expects.
+type discogsTransport struct {
 	base      http.RoundTripper
 	userAgent string
+	token     string
 }
 
 // RoundTrip implements the http.RoundTripper interface
-func (t *userAgentTransport) RoundTrip(req *http.Request) (*http.Response, error) {
+func (t *discogsTransport) RoundTrip(req *http.Request) (*http.Response, error) {
+	req = req.Clone(req.Context())
 	req.Header.Set("User-Agent", t.userAgent)
+	if t.token != "" {
+		req.Header.Set("Authorization", "Discogs token="+t.token)
+	}
 	return t.base.RoundTrip(req)
 }
