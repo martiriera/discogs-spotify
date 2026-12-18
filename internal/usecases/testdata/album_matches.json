@@ -1,0 +1,4455 @@
+[
+  {
+    "why": "Spotify drops the trailing period of \"Jr.\"",
+    "title": "Francis Trouble (Vol. 1)",
+    "artists": [
+      {
+        "name": "Albert Hammond Jr.",
+        "anv": "Albert Hammond Jr"
+      }
+    ],
+    "want_id": "3SwIjv6JSHkY14XUbOAtkp",
+    "want_name": "Francis Trouble",
+    "searches": [
+      {
+        "artist": "Albert Hammond Jr.",
+        "title": "Francis Trouble",
+        "results": [
+          {
+            "id": "3SwIjv6JSHkY14XUbOAtkp",
+            "name": "Francis Trouble",
+            "artists": [
+              "Albert Hammond Jr"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Albert Hammond Jr.",
+        "title": "Francis Trouble",
+        "free_text": true,
+        "results": [
+          {
+            "id": "3SwIjv6JSHkY14XUbOAtkp",
+            "name": "Francis Trouble",
+            "artists": [
+              "Albert Hammond Jr"
+            ]
+          },
+          {
+            "id": "0sIs6keMyIxLNpVxi9Q6q6",
+            "name": "Under the Christmas Tree",
+            "artists": [
+              "Albert Hammond"
+            ]
+          },
+          {
+            "id": "3w9JGqLaRXdzH6QW6ETKAu",
+            "name": "My Spanish Album",
+            "artists": [
+              "Albert Hammond"
+            ]
+          },
+          {
+            "id": "1f0sk6nRQk0OeKqnwyZMh5",
+            "name": "Albert Louis Hammond (Remasterizado)",
+            "artists": [
+              "Albert Hammond"
+            ]
+          },
+          {
+            "id": "088u7Mo2MOvySLnc8Qj76T",
+            "name": "Legend",
+            "artists": [
+              "Albert Hammond"
+            ]
+          },
+          {
+            "id": "51YO1tSl0EFBwXBqGNHm0i",
+            "name": "Albert Hammond",
+            "artists": [
+              "Albert Hammond"
+            ]
+          },
+          {
+            "id": "4Wgdypj8BX0HONZv1bkcDz",
+            "name": "The Very Best Of - It Never Rains In Southern California",
+            "artists": [
+              "Albert Hammond"
+            ]
+          },
+          {
+            "id": "1pJT6SArgRf1aQ5DCTxl7g",
+            "name": "Yours to Keep",
+            "artists": [
+              "Albert Hammond Jr"
+            ]
+          },
+          {
+            "id": "6MLnNz32lkIKVTcu5d7Ax6",
+            "name": "AHJ",
+            "artists": [
+              "Albert Hammond Jr"
+            ]
+          },
+          {
+            "id": "2k2MADUj4Fd3mhJWQbQoqt",
+            "name": "Blues \u0026 Trouble (Blues Reference 1983-1985)",
+            "artists": [
+              "Buster Benton"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Discogs disambiguation (2) on the artist",
+    "title": "Black Islands",
+    "artists": [
+      {
+        "name": "Black Islands (2)"
+      }
+    ],
+    "want_id": "2M8Ulgv5fFgKzCUtK0MUTz",
+    "want_name": "Black Islands",
+    "searches": [
+      {
+        "artist": "Black Islands",
+        "title": "Black Islands",
+        "results": [
+          {
+            "id": "2M8Ulgv5fFgKzCUtK0MUTz",
+            "name": "Black Islands",
+            "artists": [
+              "Black Islands"
+            ]
+          },
+          {
+            "id": "05tt3sjC3GyPowkESh3Tl9",
+            "name": "Black Squares / White Islands",
+            "artists": [
+              "Black Squares / White Islands"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Black Islands",
+        "title": "Black Islands",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2M8Ulgv5fFgKzCUtK0MUTz",
+            "name": "Black Islands",
+            "artists": [
+              "Black Islands"
+            ]
+          },
+          {
+            "id": "0IzpAGRpjLqIQLt4FvmW7m",
+            "name": "Black Out Days (Future Islands Remix)",
+            "artists": [
+              "Phantogram"
+            ]
+          },
+          {
+            "id": "51DQUyUCSwUuIErPPGUcFj",
+            "name": "Black Out Days [Future Islands Remix (Slowed)]",
+            "artists": [
+              "Phantogram",
+              "xxtristanxo",
+              "Slowed Radio"
+            ]
+          },
+          {
+            "id": "0t48NaFhPJXFMxDevLXHB3",
+            "name": "Black Out Days - Future Islands Remix (Slowed)",
+            "artists": [
+              "Slowed Radio"
+            ]
+          },
+          {
+            "id": "2bfTaEFyvRmUp3FSclMVHG",
+            "name": "Soul Jazz Records presents LIFE BETWEEN ISLANDS - Soundsystem Culture: Black Musical Expression in the UK 1973-2006",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "4g4Y0APkbyBTYXlLKZ1QL8",
+            "name": "Black is Beltza II: Ainhoa (Soinu-Banda)",
+            "artists": [
+              "Fermin Muguruza"
+            ]
+          },
+          {
+            "id": "0g3SC9amF7L6hC0fyL2ys8",
+            "name": "Islands, Wilds \u0026 Ancient Skies (Alola, Galar and Hisui)",
+            "artists": [
+              "nightwalker"
+            ]
+          },
+          {
+            "id": "17GC0y8Pi3RQflQtDD5LK0",
+            "name": "Islands",
+            "artists": [
+              "Bear's Den"
+            ]
+          },
+          {
+            "id": "3WoHYiJLkjJ0ZsDKVG9NPh",
+            "name": "Rock Island Line",
+            "artists": [
+              "Blues Delight"
+            ]
+          },
+          {
+            "id": "085ctNcpQIlZqoqIdVyY4X",
+            "name": "Underweather",
+            "artists": [
+              "Blank Atlas"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Spanish title = original title",
+    "title": "Deseo = Desire",
+    "artists": [
+      {
+        "name": "Bob Dylan"
+      }
+    ],
+    "want_id": "1T8usYsiGEMPMQOLFgJEbE",
+    "want_name": "Desire",
+    "searches": [
+      {
+        "artist": "Bob Dylan",
+        "title": "Deseo",
+        "results": null
+      },
+      {
+        "artist": "Bob Dylan",
+        "title": "Desire",
+        "results": [
+          {
+            "id": "1T8usYsiGEMPMQOLFgJEbE",
+            "name": "Desire",
+            "artists": [
+              "Bob Dylan"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Bob Dylan",
+        "title": "Deseo",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1T8usYsiGEMPMQOLFgJEbE",
+            "name": "Desire",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "0o1uFxZ1VTviqvNaYkTJek",
+            "name": "The Freewheelin' Bob Dylan",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "6Ylr6c6snKHzMBaZHXHEWm",
+            "name": "Christmas In The Heart",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "1y3abw64BlSEeFuuhjlke1",
+            "name": "The Essential Bob Dylan",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "2Pj2kZM5XpyIeyFBTAVulL",
+            "name": "Pat Garrett \u0026 Billy The Kid (Soundtrack From The Motion Picture)",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "5OlEEw6gIk32eMhOqRlfGu",
+            "name": "Bob Dylan - 30th Anniversary Concert Celebration [(Deluxe Edition) [Remastered]]",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "48efaobqOTbvnlxbETstey",
+            "name": "New Morning",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "7DZeLXvr9eTVpyI1OlqtcS",
+            "name": "The Times They Are A-Changin'",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "4WD4pslu83FF6oMa1e19mF",
+            "name": "Blood On The Tracks",
+            "artists": [
+              "Bob Dylan"
+            ]
+          },
+          {
+            "id": "0WCUpdYXsvpM8Bed8w4vQF",
+            "name": "Deseo Carnal",
+            "artists": [
+              "Alaska Y Dinarama"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "zero-width spaces in the title; A/B single named after its A-side",
+    "title": " Conf​ó​s i calent / El fred no ens trobarà",
+    "artists": [
+      {
+        "name": "Bons Nois"
+      }
+    ],
+    "want_id": "3O1WhrlHHUyiEwVnOurpS6",
+    "want_name": "Confós i calent",
+    "searches": [
+      {
+        "artist": "Bons Nois",
+        "title": "Confós i calent / El fred no ens trobarà",
+        "results": null
+      },
+      {
+        "artist": "Bons Nois",
+        "title": "Confós i calent",
+        "results": [
+          {
+            "id": "3O1WhrlHHUyiEwVnOurpS6",
+            "name": "Confós i calent",
+            "artists": [
+              "Bons nois"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Bons Nois",
+        "title": "Confós i calent / El fred no ens trobarà",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2j3LakmuxNaUodC7vgDBhH",
+            "name": "El fred no ens trobarà",
+            "artists": [
+              "Bons nois"
+            ]
+          },
+          {
+            "id": "3O1WhrlHHUyiEwVnOurpS6",
+            "name": "Confós i calent",
+            "artists": [
+              "Bons nois"
+            ]
+          },
+          {
+            "id": "1iL2saB2w06bS7T5pSEeN9",
+            "name": "Sento sentiments",
+            "artists": [
+              "Bons nois"
+            ]
+          },
+          {
+            "id": "7fJY76H0su2PMhF696Mf96",
+            "name": "Delta",
+            "artists": [
+              "Bons nois"
+            ]
+          },
+          {
+            "id": "43SpGQMjGpZNVwiIk1nSIO",
+            "name": "Fans del Sol",
+            "artists": [
+              "Oques Grasses"
+            ]
+          },
+          {
+            "id": "5mWWBnBavPMMdim9GBlSQg",
+            "name": "Un dia no sé com",
+            "artists": [
+              "Oques Grasses"
+            ]
+          },
+          {
+            "id": "20CsBIZBRidlfUJkeywxOh",
+            "name": "T'he Trobat a Faltar",
+            "artists": [
+              "Buhos",
+              "En Tol Sarmiento"
+            ]
+          },
+          {
+            "id": "1CdWF8xtGXtEuIUpv9QYQb",
+            "name": "a la freSka",
+            "artists": [
+              "Figa Flawas"
+            ]
+          },
+          {
+            "id": "1uHpyjAqCTHCcQix4YidNd",
+            "name": "Bondia",
+            "artists": [
+              "Els Pets"
+            ]
+          },
+          {
+            "id": "7nl8rKQNgvbc3kQPVC2xB7",
+            "name": "Cants, crits, baralles",
+            "artists": [
+              "Al·lèrgiques al pol·len"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "self-titled: the unquoted album:/artist: filters find nothing",
+    "title": "Cala Vento",
+    "artists": [
+      {
+        "name": "Cala Vento"
+      }
+    ],
+    "want_id": "0ezel7A9MmjW34qOj6cGJI",
+    "want_name": "Cala Vento",
+    "searches": [
+      {
+        "artist": "Cala Vento",
+        "title": "Cala Vento",
+        "results": [
+          {
+            "id": "0ezel7A9MmjW34qOj6cGJI",
+            "name": "Cala Vento",
+            "artists": [
+              "Cala Vento"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Cala Vento",
+        "title": "Cala Vento",
+        "free_text": true,
+        "results": [
+          {
+            "id": "0ezel7A9MmjW34qOj6cGJI",
+            "name": "Cala Vento",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "0lLjSPnUroFYiqaY6h4Sep",
+            "name": "Casa Linda",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "7LkiFbaBqq8PcAxD2HC7Dz",
+            "name": "Brindis",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "7E5iW55t2shiMNophoiLdh",
+            "name": "Balanceo",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "6ubgbXCIbMRVOxiUlbnQfE",
+            "name": "Fruto Panorama",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "63ROhvsMP9yc1RKCM1zP48",
+            "name": "Unos poco y otros tanto",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "40Y25x5HegPDKRlQvihdF7",
+            "name": "Del Montón",
+            "artists": [
+              "Sr. Chinarro",
+              "Cala Vento",
+              "Mishima"
+            ]
+          },
+          {
+            "id": "29NfPZ2M30xlEnj7updQwU",
+            "name": "Teletecho y El Acecho",
+            "artists": [
+              "Cala Vento"
+            ]
+          },
+          {
+            "id": "1zSowbKLGWW8qwY7H8Hr7Z",
+            "name": "CALA BOCA PXTA",
+            "artists": [
+              "2KE"
+            ]
+          },
+          {
+            "id": "3J4W4atlBOchLzOfn6SfdD",
+            "name": "Con Calma",
+            "artists": [
+              "Juanlu Montoya"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "artist name variation: Deodato",
+    "title": "Prelude",
+    "artists": [
+      {
+        "name": "Eumir Deodato",
+        "anv": "Deodato"
+      }
+    ],
+    "want_id": "246Qr8alRj19uzDFPfe4te",
+    "want_name": "Prelude",
+    "searches": [
+      {
+        "artist": "Eumir Deodato",
+        "title": "Prelude",
+        "results": null
+      },
+      {
+        "artist": "Deodato",
+        "title": "Prelude",
+        "results": [
+          {
+            "id": "61UptfdHkRU4XLENPYQcSv",
+            "name": "Prelude (CTI Records 40th Anniversary Edition)",
+            "artists": [
+              "Deodato"
+            ]
+          },
+          {
+            "id": "246Qr8alRj19uzDFPfe4te",
+            "name": "Prelude",
+            "artists": [
+              "Deodato"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Eumir Deodato",
+        "title": "Prelude",
+        "free_text": true,
+        "results": [
+          {
+            "id": "61UptfdHkRU4XLENPYQcSv",
+            "name": "Prelude (CTI Records 40th Anniversary Edition)",
+            "artists": [
+              "Deodato"
+            ]
+          },
+          {
+            "id": "246Qr8alRj19uzDFPfe4te",
+            "name": "Prelude",
+            "artists": [
+              "Deodato"
+            ]
+          },
+          {
+            "id": "3qFbVGtcmkaZ9XSYKILuHQ",
+            "name": "Eumir Deodato",
+            "artists": [
+              "Deodato"
+            ]
+          },
+          {
+            "id": "2Khhkp59ort4Jx06Q9mp9q",
+            "name": "The Crossing",
+            "artists": [
+              "Eumir Deodato"
+            ]
+          },
+          {
+            "id": "5e3mq4TT4RLn4VXfgKV6MU",
+            "name": "John Coltrane And Johnny Hartman",
+            "artists": [
+              "John Coltrane",
+              "Johnny Hartman"
+            ]
+          },
+          {
+            "id": "6MinQE3GG7Xb9GWrOoAWEz",
+            "name": "Today And Tomorrow",
+            "artists": [
+              "McCoy Tyner"
+            ]
+          },
+          {
+            "id": "4c0LKvyOYloadl5pezO07S",
+            "name": "Today And Now",
+            "artists": [
+              "Coleman Hawkins Quartet"
+            ]
+          },
+          {
+            "id": "5wa0g0eCwlUbSWclZtTp4E",
+            "name": "Prelude",
+            "artists": [
+              "Luke Marantz Trio"
+            ]
+          },
+          {
+            "id": "14ZZlFOhxNjKaxEM0ZUFaY",
+            "name": "No Second",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "2z80KrArS66My84E5XgFts",
+            "name": "Numbers",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "artist name variation: The Hotknives",
+    "title": "Home",
+    "artists": [
+      {
+        "name": "Hotknives",
+        "anv": "The Hotknives"
+      }
+    ],
+    "want_id": "79n7x6CoNJxH0k9KypOCpA",
+    "want_name": "Home",
+    "searches": [
+      {
+        "artist": "Hotknives",
+        "title": "Home",
+        "results": [
+          {
+            "id": "79n7x6CoNJxH0k9KypOCpA",
+            "name": "Home",
+            "artists": [
+              "The Hotknives"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Hotknives",
+        "title": "Home",
+        "free_text": true,
+        "results": [
+          {
+            "id": "79n7x6CoNJxH0k9KypOCpA",
+            "name": "Home",
+            "artists": [
+              "The Hotknives"
+            ]
+          },
+          {
+            "id": "0LrCDhOT5EHDjbCfRCwBSs",
+            "name": "The Way Things Are",
+            "artists": [
+              "Hotknives"
+            ]
+          },
+          {
+            "id": "1xBFiFrTO9XDlQkL2g0tkN",
+            "name": "Hot and Slippy",
+            "artists": [
+              "The Prince of Devonshire"
+            ]
+          },
+          {
+            "id": "4hYp6V6TaEBgKzth72SLyz",
+            "name": "Home",
+            "artists": [
+              "ODYSSAY",
+              "Two Are"
+            ]
+          },
+          {
+            "id": "5SjrBY5Dguvw7UYDIC9Fut",
+            "name": "Knives Out (Original Motion Picture Soundtrack)",
+            "artists": [
+              "Nathan Johnson"
+            ]
+          },
+          {
+            "id": "5tQk90xoP12PWz4lZ9m7KP",
+            "name": "Home",
+            "artists": [
+              "Snow in April"
+            ]
+          },
+          {
+            "id": "6oSw3N3tLlqiy8Ke2ndhCY",
+            "name": "Home",
+            "artists": [
+              "Stoto"
+            ]
+          },
+          {
+            "id": "5Tv7IiWdkiSlsEFNHsRSsU",
+            "name": "Home",
+            "artists": [
+              "Chunkee"
+            ]
+          },
+          {
+            "id": "0I6kFGQFmLI6cM6rudZZXG",
+            "name": "Home Time",
+            "artists": [
+              "Milo Korbenski",
+              "Helen Ganya"
+            ]
+          },
+          {
+            "id": "0LJvM3qpJvzSufMIUZ9kK0",
+            "name": "Hot Kindness",
+            "artists": [
+              "Pascal Colbert"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "original title = Spanish title",
+    "title": "The Idiot = El Idiota",
+    "artists": [
+      {
+        "name": "Iggy Pop"
+      }
+    ],
+    "want_id": "78UazygH85UAB0qXqQpzg6",
+    "want_name": "The Idiot",
+    "searches": [
+      {
+        "artist": "Iggy Pop",
+        "title": "The Idiot",
+        "results": [
+          {
+            "id": "78UazygH85UAB0qXqQpzg6",
+            "name": "The Idiot",
+            "artists": [
+              "Iggy Pop"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Iggy Pop",
+        "title": "El Idiota",
+        "results": null
+      },
+      {
+        "artist": "Iggy Pop",
+        "title": "The Idiot",
+        "free_text": true,
+        "results": [
+          {
+            "id": "78UazygH85UAB0qXqQpzg6",
+            "name": "The Idiot",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "2jnV6ytZOmt71iEC5xHEYz",
+            "name": "Lust For Life",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "39vZUsVRUvo1l2HwR7Cfpg",
+            "name": "A Million In Prizes: Iggy Pop Anthology (Edited Version)",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "4qHxDHh1Go7ZR6d8fPC2Pd",
+            "name": "Lust For Life (The Prodigy Remix)",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "2Il7QADGDfqLRsJkAx0JY8",
+            "name": "Brick By Brick",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "2uZ1gpEIyqpSG5EaMWaAe2",
+            "name": "Après (10th-anniversary edition)",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "3f3HzLIKkqOGDAL0Iy0woi",
+            "name": "American Caesar",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "4j1zp01LTkV9kNWAuKU45c",
+            "name": "Blah-Blah-Blah",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "62VSZ71LvrUh1VoSuPgzXd",
+            "name": "EVERY LOSER",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "4y0DpbIDRVqf8MPGs1pvBu",
+            "name": "Skull Ring",
+            "artists": [
+              "Iggy Pop"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Spanish translation in quotes",
+    "title": "New Values \"Nuevos Valores\"",
+    "artists": [
+      {
+        "name": "Iggy Pop"
+      }
+    ],
+    "want_id": "5MMqSMFphOrGIXmlYN9Whc",
+    "want_name": "New Values",
+    "searches": [
+      {
+        "artist": "Iggy Pop",
+        "title": "New Values",
+        "results": [
+          {
+            "id": "5MMqSMFphOrGIXmlYN9Whc",
+            "name": "New Values",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "61dnxc24ZLz3tVWpk2UJju",
+            "name": "New Values",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "3KguNIVbxTun8rdPdXh1V1",
+            "name": "New Values",
+            "artists": [
+              "Iggy Pop"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Iggy Pop",
+        "title": "Nuevos Valores",
+        "results": null
+      },
+      {
+        "artist": "Iggy Pop",
+        "title": "New Values",
+        "free_text": true,
+        "results": [
+          {
+            "id": "5MMqSMFphOrGIXmlYN9Whc",
+            "name": "New Values",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "61dnxc24ZLz3tVWpk2UJju",
+            "name": "New Values",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "3KguNIVbxTun8rdPdXh1V1",
+            "name": "New Values",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "39vZUsVRUvo1l2HwR7Cfpg",
+            "name": "A Million In Prizes: Iggy Pop Anthology (Edited Version)",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "2jnV6ytZOmt71iEC5xHEYz",
+            "name": "Lust For Life",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "4qHxDHh1Go7ZR6d8fPC2Pd",
+            "name": "Lust For Life (The Prodigy Remix)",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "2uZ1gpEIyqpSG5EaMWaAe2",
+            "name": "Après (10th-anniversary edition)",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "2Il7QADGDfqLRsJkAx0JY8",
+            "name": "Brick By Brick",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "3f3HzLIKkqOGDAL0Iy0woi",
+            "name": "American Caesar",
+            "artists": [
+              "Iggy Pop"
+            ]
+          },
+          {
+            "id": "4j1zp01LTkV9kNWAuKU45c",
+            "name": "Blah-Blah-Blah",
+            "artists": [
+              "Iggy Pop"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "artist name variation: Sisa",
+    "title": "Galeta Galàctica",
+    "artists": [
+      {
+        "name": "Jaume Sisa",
+        "anv": "Sisa"
+      }
+    ],
+    "want_id": "1uVAvgAiI5NPv8X0re0KFk",
+    "want_name": "Galeta galàctica",
+    "searches": [
+      {
+        "artist": "Jaume Sisa",
+        "title": "Galeta Galàctica",
+        "results": null
+      },
+      {
+        "artist": "Sisa",
+        "title": "Galeta Galàctica",
+        "results": [
+          {
+            "id": "1uVAvgAiI5NPv8X0re0KFk",
+            "name": "Galeta galàctica",
+            "artists": [
+              "Sisa"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Jaume Sisa",
+        "title": "Galeta Galàctica",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1uVAvgAiI5NPv8X0re0KFk",
+            "name": "Galeta galàctica",
+            "artists": [
+              "Sisa"
+            ]
+          },
+          {
+            "id": "4VHWdxJ9D6SoL4Ef2Z8t1q",
+            "name": "Galicia mágica",
+            "artists": [
+              "@rlu69musicIA"
+            ]
+          },
+          {
+            "id": "1MGg8o2nEQ8qSPvgUlyFOF",
+            "name": "Evolving",
+            "artists": [
+              "Auric Sensation"
+            ]
+          },
+          {
+            "id": "52IAI52oiwAmU4RdHGf9fh",
+            "name": "Counting Silence",
+            "artists": [
+              "Solitudine Sono"
+            ]
+          },
+          {
+            "id": "6uHd1iOVVFyCCb39nmHTTq",
+            "name": "Infinito",
+            "artists": [
+              "Auctor Noctis"
+            ]
+          },
+          {
+            "id": "6JP44eUE7h6nTvVEpYbQjG",
+            "name": "Nocturnal Echoes",
+            "artists": [
+              "S Dedalus"
+            ]
+          },
+          {
+            "id": "1tFPG5LFOIK3Vdl4w1Ld1u",
+            "name": "Antares",
+            "artists": [
+              "Spatia Sonica"
+            ]
+          },
+          {
+            "id": "1yu3bTGJ7MMJV85Jj855wP",
+            "name": "Momentum",
+            "artists": [
+              "Astral Tides"
+            ]
+          },
+          {
+            "id": "2fHj28WeBwmohCjdLZcXrP",
+            "name": "Pangea",
+            "artists": [
+              "Lunar Fern"
+            ]
+          },
+          {
+            "id": "7nwRHWSKdRIZldWOmhaiU0",
+            "name": "Solstice Dawn",
+            "artists": [
+              "Obscura Drift"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "A/B single named after its A-side",
+    "title": "Black Is Black / I Want A Name",
+    "artists": [
+      {
+        "name": "Los Bravos"
+      }
+    ],
+    "want_id": "4mtO1j9fDmDwPWp1kGiWFN",
+    "want_name": "Black Is Black",
+    "searches": [
+      {
+        "artist": "Los Bravos",
+        "title": "Black Is Black / I Want A Name",
+        "results": null
+      },
+      {
+        "artist": "Los Bravos",
+        "title": "Black Is Black",
+        "results": [
+          {
+            "id": "4mtO1j9fDmDwPWp1kGiWFN",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "1LIqInFdGuStwWIIntssTq",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "3rYRzQmxJd9iIk9b1n5Ndb",
+            "name": "Black is Black (Live)",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "0yxIKp4aV7TOzX3MRjAYGh",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "2tYLieAE6BgemnEVwrvcMR",
+            "name": "Black Is Back",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "3WEJSlYtgtCKXd9bc0trzU",
+            "name": "Black is Black (Remastered 2024)",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "5kfTOaJfobKNc0khp55p44",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "742JaBz45u4nAjPVOtl00L",
+            "name": "Black Is Black (Party Sax Remix)",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "1S4ncvc7ysb0smO4oJnqq7",
+            "name": "Black Is Black (Rerecording) [Remastered 2025]",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "0jT4PHtogozIWUL82myFs0",
+            "name": "Negro Es (Black Is Black)",
+            "artists": [
+              "Los Bravos"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Los Bravos",
+        "title": "Black Is Black / I Want A Name",
+        "free_text": true,
+        "results": [
+          {
+            "id": "4mtO1j9fDmDwPWp1kGiWFN",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "3rYRzQmxJd9iIk9b1n5Ndb",
+            "name": "Black is Black (Live)",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "3WEJSlYtgtCKXd9bc0trzU",
+            "name": "Black is Black (Remastered 2024)",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "1LIqInFdGuStwWIIntssTq",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "0yxIKp4aV7TOzX3MRjAYGh",
+            "name": "Black Is Black",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "1mqa7O9DkV8QMS7Sul9yPY",
+            "name": "Los Bravos",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "50Gexvu5QiZPIJDaDIIz8k",
+            "name": "Los Chicos Con las Chicas",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "28dzCTqZuWh1EtBz1FOEuU",
+            "name": "Bring a Little Lovin'",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "7jlAdOhub64VtRHs1HRd7W",
+            "name": "Orígenes (Remasterizado)",
+            "artists": [
+              "Los Bravos"
+            ]
+          },
+          {
+            "id": "6xdiJ1Fexr0r7A9Wb1FHdJ",
+            "name": "Wonderful Life",
+            "artists": [
+              "Black"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "trailing ellipsis",
+    "title": "Penyora...",
+    "artists": [
+      {
+        "name": "Marina Rossell"
+      }
+    ],
+    "want_id": "2cNGrqHSrdEbdNtVDnYD2U",
+    "want_name": "Penyora",
+    "searches": [
+      {
+        "artist": "Marina Rossell",
+        "title": "Penyora",
+        "results": [
+          {
+            "id": "2cNGrqHSrdEbdNtVDnYD2U",
+            "name": "Penyora",
+            "artists": [
+              "Marina Rossell"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Marina Rossell",
+        "title": "Penyora",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2cNGrqHSrdEbdNtVDnYD2U",
+            "name": "Penyora",
+            "artists": [
+              "Marina Rossell"
+            ]
+          },
+          {
+            "id": "7xWMGBYTqBOY6WpWnG80lf",
+            "name": "Marítim",
+            "artists": [
+              "Marina Rossell"
+            ]
+          },
+          {
+            "id": "3gsGS5vhPH4dUfEzbxYaYm",
+            "name": "Marina Rossell Canta Moustaki",
+            "artists": [
+              "Marina Rossell"
+            ]
+          },
+          {
+            "id": "12YeLThU9GjTDQ23D8ks9m",
+            "name": "Vistas al Mar",
+            "artists": [
+              "Marina Rossell"
+            ]
+          },
+          {
+            "id": "5eoR9EoywcaiOrM9M0byML",
+            "name": "Ha Llovido",
+            "artists": [
+              "Marina Rossell"
+            ]
+          },
+          {
+            "id": "7igLnNu1BTR55GnN49wfoW",
+            "name": "Canta Moustaki y Canciones de la Resistencia",
+            "artists": [
+              "Marina Rossell"
+            ]
+          },
+          {
+            "id": "1UrsY3qtKJgfH2dSPz1uWt",
+            "name": "LA MARINA STA MORENA",
+            "artists": [
+              "Figa Flawas"
+            ]
+          },
+          {
+            "id": "2Gl1kSSy7uO04VggpET539",
+            "name": "Marines A Pleno Sol",
+            "artists": [
+              "LOS NIKIS"
+            ]
+          },
+          {
+            "id": "7a8m6wJ1ggpaIadtBkeaX0",
+            "name": "Lo he intentado",
+            "artists": [
+              "Marina Reche"
+            ]
+          },
+          {
+            "id": "0S2VTpsz7yF2ptzZzVt9M5",
+            "name": "Seis Peniques",
+            "artists": [
+              "Sofia Ellar"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "title on Spotify is the part in parentheses",
+    "title": "R (Rated R)",
+    "artists": [
+      {
+        "name": "Queens Of The Stone Age"
+      }
+    ],
+    "want_id": "10UBEkRjqtl0iT2BRAwcto",
+    "want_name": "Rated R - Deluxe Edition",
+    "searches": [
+      {
+        "artist": "Queens Of The Stone Age",
+        "title": "R",
+        "results": [
+          {
+            "id": "10UBEkRjqtl0iT2BRAwcto",
+            "name": "Rated R - Deluxe Edition",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "2ZTDmH94OLjeNaOvT7Ngwk",
+            "name": "In Times New Roman...",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "2hbBKkFjvCmxVQGdzBzYtT",
+            "name": "Run Away From the Mob",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Queens Of The Stone Age",
+        "title": "R",
+        "free_text": true,
+        "results": [
+          {
+            "id": "10UBEkRjqtl0iT2BRAwcto",
+            "name": "Rated R - Deluxe Edition",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "2ZTDmH94OLjeNaOvT7Ngwk",
+            "name": "In Times New Roman...",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "2hbBKkFjvCmxVQGdzBzYtT",
+            "name": "Run Away From the Mob",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "5nAkKJVCUOIyHYkDZLTjn6",
+            "name": "Lullaby Renditions of Queens of the Stone Age",
+            "artists": [
+              "Rockabye Baby!"
+            ]
+          },
+          {
+            "id": "1w71aBHYJ1zTOsSsmr2Fca",
+            "name": "Era Vulgaris",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "5T5NM01392dvvd4EhGrCnj",
+            "name": "...Like Clockwork",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "0PSTqZ8cInMb1Wr68Uqdwp",
+            "name": "Queens of the Stone Age",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "5WQcyQbOboamqTCuUr2Txy",
+            "name": "Lullaby Versions of Queens of the Stone Age",
+            "artists": [
+              "Twinkle Twinkle Little Rock Star"
+            ]
+          },
+          {
+            "id": "4GUyvsWXjynz867s6Lww2p",
+            "name": "Perfecth",
+            "artists": [
+              "Queens of the Stone Age"
+            ]
+          },
+          {
+            "id": "0NccctCnKN7oWArujYN1uW",
+            "name": "Queens of the Stone Age",
+            "artists": [
+              "Fuckthtx"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "accent missing on Spotify artist",
+    "title": "Barriobajero",
+    "artists": [
+      {
+        "name": "Ramoncín"
+      }
+    ],
+    "want_id": "2Gc9nsnHV049TFqXj30WZ5",
+    "want_name": "Barriobajero (Remaster 40 Aniversario)",
+    "searches": [
+      {
+        "artist": "Ramoncín",
+        "title": "Barriobajero",
+        "results": [
+          {
+            "id": "2Gc9nsnHV049TFqXj30WZ5",
+            "name": "Barriobajero (Remaster 40 Aniversario)",
+            "artists": [
+              "Ramoncin"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Ramoncín",
+        "title": "Barriobajero",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2Gc9nsnHV049TFqXj30WZ5",
+            "name": "Barriobajero (Remaster 40 Aniversario)",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "7Av573P2WonlvNJwPoY4CG",
+            "name": "La Vida En El Filo",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "2tyTMZZW1JUPx4ZNlkufdc",
+            "name": "Ramoncín y WC? (Edición 40 Aniversario)",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "1ckB2GAUFFgnlAUjyWptsY",
+            "name": "Arañando La Ciudad - 35 aniversario",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "4fO5hy25MSd8wzP92n8CFM",
+            "name": "1978 - 2008. Memoria Audiovisual",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "7MUUF8hz6OLQDQY0EYu0aU",
+            "name": "Ramoncinco",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "0TXXfuJy2zJ50x94VvCuqZ",
+            "name": "Barricada",
+            "artists": [
+              "Barricada"
+            ]
+          },
+          {
+            "id": "3WZIONYoawdo0t3MIMSQ7P",
+            "name": "Pel barri es comenta",
+            "artists": [
+              "La Ludwig Band"
+            ]
+          },
+          {
+            "id": "1igg2SUFPTOBZ2tElMXHDs",
+            "name": "Al Limite, Vivo Y Salvaje",
+            "artists": [
+              "Ramoncin"
+            ]
+          },
+          {
+            "id": "76NKx3MhJp4BbR6u0mvYYn",
+            "name": "Romancero",
+            "artists": [
+              "La Bien Querida"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "hyphen vs space",
+    "title": "Photo-Finish",
+    "artists": [
+      {
+        "name": "Rory Gallagher"
+      }
+    ],
+    "want_id": "6mzKw8PnosDQ2sxsOylICG",
+    "want_name": "Photo Finish (Remastered 2017)",
+    "searches": [
+      {
+        "artist": "Rory Gallagher",
+        "title": "Photo-Finish",
+        "results": [
+          {
+            "id": "6mzKw8PnosDQ2sxsOylICG",
+            "name": "Photo Finish (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Rory Gallagher",
+        "title": "Photo-Finish",
+        "free_text": true,
+        "results": [
+          {
+            "id": "6mzKw8PnosDQ2sxsOylICG",
+            "name": "Photo Finish (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "3WCI2MCuEXBH6DBSc22XB5",
+            "name": "Rory Gallagher (50th Anniversary Edition / Super Deluxe)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "3tk9uyWCvfQbkmvROJGUXB",
+            "name": "Rory Gallagher (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "6C418YFIg1MVKldv9rpS16",
+            "name": "Rory Gallagher (50th Anniversary Edition)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "4lC6XXj4Cq9rsaJh7EghRg",
+            "name": "Tattoo (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "39iD8VFWbnFbidWzR3AEhv",
+            "name": "Live! In Europe (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "31Sza8aKnWhwkUtcBdQfML",
+            "name": "Blueprint (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "7x2Smoj4FGRfcDHbwmDMaJ",
+            "name": "Calling Card (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "5o5I17kDIyB7c5iAOhslmJ",
+            "name": "Deuce (Remastered 2017)",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          },
+          {
+            "id": "1oKWgM9Td5XbgUweHSRGXB",
+            "name": "Blues",
+            "artists": [
+              "Rory Gallagher"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "accents and comma missing on Spotify",
+    "title": "Delírios, Delícias",
+    "artists": [
+      {
+        "name": "Simone (3)"
+      }
+    ],
+    "want_id": "1JYt2TdDZ892RB6bns5bGp",
+    "want_name": "Delirios Delicias",
+    "searches": [
+      {
+        "artist": "Simone",
+        "title": "Delírios, Delícias",
+        "results": [
+          {
+            "id": "1JYt2TdDZ892RB6bns5bGp",
+            "name": "Delirios Delicias",
+            "artists": [
+              "Simone"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Simone",
+        "title": "Delírios, Delícias",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1JYt2TdDZ892RB6bns5bGp",
+            "name": "Delirios Delicias",
+            "artists": [
+              "Simone"
+            ]
+          },
+          {
+            "id": "6BPQRDQ1y6gbgCCaOMry6i",
+            "name": "Recordando Simone",
+            "artists": [
+              "Simone de Oliveira"
+            ]
+          },
+          {
+            "id": "2fUd5VOFNHkxa1GYsuekfu",
+            "name": "Pedaços de Mim",
+            "artists": [
+              "Simone de Oliveira"
+            ]
+          },
+          {
+            "id": "3Kio2MgcyFofAVIDz06sSj",
+            "name": "Pedaços",
+            "artists": [
+              "Simone"
+            ]
+          },
+          {
+            "id": "2Q9EmOVJzHgVxw5kgCmFl5",
+            "name": "Tá Delícia, Tá Gostoso",
+            "artists": [
+              "Martinho Da Vila"
+            ]
+          },
+          {
+            "id": "3wGHg2zgdZlfI5zmLJK5yd",
+            "name": "Dusk",
+            "artists": [
+              "Simone"
+            ]
+          },
+          {
+            "id": "6SbNiJDkz1W5Qsa7WkLFI6",
+            "name": "Deliciosamente amargo",
+            "artists": [
+              "La Granja"
+            ]
+          },
+          {
+            "id": "2ZTYxeqXaYLvdmoEw8sh8a",
+            "name": "Felinas",
+            "artists": [
+              "Nat Simons"
+            ]
+          },
+          {
+            "id": "5jkc9bfTpFlbK5rIzKeWdj",
+            "name": "Jazz + Bossa",
+            "artists": [
+              "Delicatessen"
+            ]
+          },
+          {
+            "id": "3JAC1LZK9BbS7XrSpvQj6b",
+            "name": "Jazz + Bossa",
+            "artists": [
+              "Delicatessen"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Spotify names it IV, the artist name is part of the Discogs title",
+    "title": "Stranglers IV (Rattus Norvegicus)",
+    "artists": [
+      {
+        "name": "The Stranglers"
+      }
+    ],
+    "want_id": "2QQviVx6NuFSanA4chNY5d",
+    "want_name": "IV",
+    "searches": [
+      {
+        "artist": "The Stranglers",
+        "title": "Stranglers IV",
+        "results": null
+      },
+      {
+        "artist": "The Stranglers",
+        "title": "Stranglers IV",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2QQviVx6NuFSanA4chNY5d",
+            "name": "IV",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "3zLQ91RSvlMXoaHcOxU4T7",
+            "name": "The Collection 1977-1982",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "6B9W97yJuTQvYL1ImrJJ6u",
+            "name": "Golden Brown",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "5KkiICXsmilvNUzGs5S6iE",
+            "name": "Decade: The Best Of 1981 - 1990",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "3bosyDPGOYmLnwMNhU06Rx",
+            "name": "La Folie",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "48wnijUgnAXYZEHSDP2JpE",
+            "name": "All the Best",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "38lyLeszq1p2sck1lB53dq",
+            "name": "Rattus Norvegicus",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "6vaA6gtaY9kZJT97F2v4zP",
+            "name": "10",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "4WsDFcdDl3UU9ztRmyxQQ4",
+            "name": "No More Heroes",
+            "artists": [
+              "The Stranglers"
+            ]
+          },
+          {
+            "id": "1MruYes9jkQuAoX4NezhUt",
+            "name": "Aural Sculpture",
+            "artists": [
+              "The Stranglers"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "duo credited as separate artists on Spotify; trailing ellipsis",
+    "title": "São Demais Os Perigos Desta Vida... ",
+    "artists": [
+      {
+        "name": "Toquinho \u0026 Vinicius",
+        "anv": "Toquinho Y Vinicius"
+      }
+    ],
+    "want_id": "0GdX8XeM7AYYH4F4RS4hJ1",
+    "want_name": "São Demais Os Perigos Desta Vida",
+    "searches": [
+      {
+        "artist": "Toquinho \u0026 Vinicius",
+        "title": "São Demais Os Perigos Desta Vida",
+        "results": null
+      },
+      {
+        "artist": "Toquinho Y Vinicius",
+        "title": "São Demais Os Perigos Desta Vida",
+        "results": null
+      },
+      {
+        "artist": "Toquinho \u0026 Vinicius",
+        "title": "São Demais Os Perigos Desta Vida",
+        "free_text": true,
+        "results": [
+          {
+            "id": "0GdX8XeM7AYYH4F4RS4hJ1",
+            "name": "São Demais Os Perigos Desta Vida",
+            "artists": [
+              "Toquinho",
+              "Vinícius de Moraes"
+            ]
+          },
+          {
+            "id": "4eF66HlgLaSlP6eJ1KlVy7",
+            "name": "20 Grandes Sucessos De Toquinho \u0026 Vinicius",
+            "artists": [
+              "Toquinho",
+              "Vinícius de Moraes"
+            ]
+          },
+          {
+            "id": "360LOg4rpwxapPot3PMUUT",
+            "name": "Toquinho e Vinícius",
+            "artists": [
+              "Toquinho",
+              "Vinícius de Moraes"
+            ]
+          },
+          {
+            "id": "5DRGRv3kZwLwislN27IaUz",
+            "name": "Vinicius \u0026 Toquinho",
+            "artists": [
+              "Vinícius de Moraes",
+              "Toquinho"
+            ]
+          },
+          {
+            "id": "4xMSICiKDofqc7Pw2j1kKZ",
+            "name": "Vinicius + Bethania + Toquinho - La Fusa (Mar del Plata) [Live]",
+            "artists": [
+              "Vinícius de Moraes"
+            ]
+          },
+          {
+            "id": "7iFtBoq7mSSnMKWoePFOpG",
+            "name": "Brasil Bossa Nova Grandes Autores Vinicius Toquinho Tom Jobin",
+            "artists": [
+              "Paula Sergio"
+            ]
+          },
+          {
+            "id": "30UlZeWolMJWISemmPi6qS",
+            "name": "Vinicius De Moraes",
+            "artists": [
+              "Vinícius de Moraes"
+            ]
+          },
+          {
+            "id": "3IGAkpd5fSALj6Z7O63D6G",
+            "name": "La Fusa (Live)",
+            "artists": [
+              "Vinícius de Moraes"
+            ]
+          },
+          {
+            "id": "0iZZivltXMjczlQrErQnaq",
+            "name": "Alma en Calma",
+            "artists": [
+              "Rulo Soul"
+            ]
+          },
+          {
+            "id": "6Ff48pfIKzZDzasCn35u2g",
+            "name": "Vibe",
+            "artists": [
+              "Aaron Sevilla",
+              "Karl Wine",
+              "Monge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "punctuation",
+    "title": "Ha!-Ha!-Ha!",
+    "artists": [
+      {
+        "name": "Ultravox"
+      }
+    ],
+    "want_id": "2hZ1EQNtczX1Zx4O0aERBF",
+    "want_name": "Ha! Ha! Ha!",
+    "searches": [
+      {
+        "artist": "Ultravox",
+        "title": "Ha!-Ha!-Ha!",
+        "results": [
+          {
+            "id": "3R1vUPDOkJNdiMIWudtebC",
+            "name": "Ultravox - Tour 2012 (Live At Hammersmith Apollo)",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "2hZ1EQNtczX1Zx4O0aERBF",
+            "name": "Ha! Ha! Ha!",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "2qglzVkWCBALdZ8JHMgJhT",
+            "name": "Ha! Ha! Ha!",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "1WMLp9iXoRqJsEe74OzSAz",
+            "name": "Ha! Ha! Ha! (Remastered \u0026 Expanded)",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "2DwCjchV7SXAsmyzO1C7q7",
+            "name": "Unity (Last Chance for humanity) [Hardstyle Remix]",
+            "artists": [
+              "UltravoxX"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Ultravox",
+        "title": "Ha!-Ha!-Ha!",
+        "free_text": true,
+        "results": [
+          {
+            "id": "3R1vUPDOkJNdiMIWudtebC",
+            "name": "Ultravox - Tour 2012 (Live At Hammersmith Apollo)",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "2hZ1EQNtczX1Zx4O0aERBF",
+            "name": "Ha! Ha! Ha!",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "1WMLp9iXoRqJsEe74OzSAz",
+            "name": "Ha! Ha! Ha! (Remastered \u0026 Expanded)",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "2qglzVkWCBALdZ8JHMgJhT",
+            "name": "Ha! Ha! Ha!",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "3gMzGxXgstsEZEfjdsIwnM",
+            "name": "The Collection",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "09H76Y3uRhgJSu7u5f3e6f",
+            "name": "Ultravox!",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "57UuXCYkx1wZW7gfl8hvjB",
+            "name": "Vienna (Remastered Definitive Edition)",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "15BhyErNMCS96rXaeAkMre",
+            "name": "Lament (2009 Remaster)",
+            "artists": [
+              "Ultravox"
+            ]
+          },
+          {
+            "id": "0YfgHaj6rcEzXIIVDj42ev",
+            "name": "Ultrasónica",
+            "artists": [
+              "Los Piratas"
+            ]
+          },
+          {
+            "id": "2DwCjchV7SXAsmyzO1C7q7",
+            "name": "Unity (Last Chance for humanity) [Hardstyle Remix]",
+            "artists": [
+              "UltravoxX"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "self-titled: the unquoted album:/artist: filters find nothing",
+    "title": "Violent Femmes",
+    "artists": [
+      {
+        "name": "Violent Femmes"
+      }
+    ],
+    "want_id": "0Ojio25IPzIrw1rUmgrhrG",
+    "want_name": "Violent Femmes",
+    "searches": [
+      {
+        "artist": "Violent Femmes",
+        "title": "Violent Femmes",
+        "results": [
+          {
+            "id": "0Ojio25IPzIrw1rUmgrhrG",
+            "name": "Violent Femmes",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "0Y0sUbIu5aIgEgiNW3Fhfg",
+            "name": "Violent Femmes (Deluxe Edition)",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "69BYin03rGTRdyDChYBxfr",
+            "name": "Permanent Record: The Very Best Of The Violent Femmes",
+            "artists": [
+              "Violent Femmes"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Violent Femmes",
+        "title": "Violent Femmes",
+        "free_text": true,
+        "results": [
+          {
+            "id": "0Ojio25IPzIrw1rUmgrhrG",
+            "name": "Violent Femmes",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "0Y0sUbIu5aIgEgiNW3Fhfg",
+            "name": "Violent Femmes (Deluxe Edition)",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "1P29pi4JtRPZfpMPnEhCLS",
+            "name": "Why Do Birds Sing?",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "69BYin03rGTRdyDChYBxfr",
+            "name": "Permanent Record: The Very Best Of The Violent Femmes",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "2nb3J8l5RKHOU3R4oTQP9u",
+            "name": "Hallowed Ground",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "7bDSKEP1qhybTrrLhXw1D3",
+            "name": "Add It Up (1981-1993)",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "5xHrI5EbpuyjnPin8cFWQy",
+            "name": "3 (US Version)",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "6XyPqSP3opwi0hjehgkLNM",
+            "name": "The Blind Leading The Naked (Remastered 2026)",
+            "artists": [
+              "Violent Femmes"
+            ]
+          },
+          {
+            "id": "0c2eDi1S58XzaqxwOC1FMZ",
+            "name": "Violator | The 12\" Singles",
+            "artists": [
+              "Depeche Mode"
+            ]
+          },
+          {
+            "id": "0Tg76MY2wNK4j37iCb6qyH",
+            "name": "Violator (Deluxe)",
+            "artists": [
+              "Depeche Mode"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "accents missing on Spotify",
+    "title": "Sedução",
+    "artists": [
+      {
+        "name": "Altay Veloso"
+      }
+    ],
+    "want_id": "4Ycg6HcuPVepBkgnNB6kmB",
+    "want_name": "Seducao",
+    "searches": [
+      {
+        "artist": "Altay Veloso",
+        "title": "Sedução",
+        "results": [
+          {
+            "id": "4Ycg6HcuPVepBkgnNB6kmB",
+            "name": "Seducao",
+            "artists": [
+              "Altay Veloso"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Altay Veloso",
+        "title": "Sedução",
+        "free_text": true,
+        "results": [
+          {
+            "id": "4Ycg6HcuPVepBkgnNB6kmB",
+            "name": "Seducao",
+            "artists": [
+              "Altay Veloso"
+            ]
+          },
+          {
+            "id": "1MGg8o2nEQ8qSPvgUlyFOF",
+            "name": "Evolving",
+            "artists": [
+              "Auric Sensation"
+            ]
+          },
+          {
+            "id": "73Ej0nAcha2E77QZogNIkl",
+            "name": "Cedar Sleep",
+            "artists": [
+              "Haze Drift"
+            ]
+          },
+          {
+            "id": "2JTPzh91oIjgG8EYuGCOh9",
+            "name": "Sospeso",
+            "artists": [
+              "Vayden Shore"
+            ]
+          },
+          {
+            "id": "52IAI52oiwAmU4RdHGf9fh",
+            "name": "Counting Silence",
+            "artists": [
+              "Solitudine Sono"
+            ]
+          },
+          {
+            "id": "6JP44eUE7h6nTvVEpYbQjG",
+            "name": "Nocturnal Echoes",
+            "artists": [
+              "S Dedalus"
+            ]
+          },
+          {
+            "id": "1tFPG5LFOIK3Vdl4w1Ld1u",
+            "name": "Antares",
+            "artists": [
+              "Spatia Sonica"
+            ]
+          },
+          {
+            "id": "3aap3qCTXc4PWlIKFx3TG1",
+            "name": "Underway",
+            "artists": [
+              "Solitudine Sono"
+            ]
+          },
+          {
+            "id": "4voPknpxDmvRuHf7mN6WRl",
+            "name": "Drifting",
+            "artists": [
+              "Silentia Dua"
+            ]
+          },
+          {
+            "id": "1fzMxIOroEp7PIAg5Y1zD2",
+            "name": "Renewal",
+            "artists": [
+              "Sera Lunare"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "leading article Os missing on Spotify; only free text finds it",
+    "title": "Acabou Chorare",
+    "artists": [
+      {
+        "name": "Os Novos Baianos"
+      }
+    ],
+    "want_id": "76iTNsPU1yhKWcQrTc2qdA",
+    "want_name": "Acabou Chorare",
+    "searches": [
+      {
+        "artist": "Os Novos Baianos",
+        "title": "Acabou Chorare",
+        "results": null
+      },
+      {
+        "artist": "Os Novos Baianos",
+        "title": "Acabou Chorare",
+        "free_text": true,
+        "results": [
+          {
+            "id": "76iTNsPU1yhKWcQrTc2qdA",
+            "name": "Acabou Chorare",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "6rnUrxUNC99FMRxEzI3QeG",
+            "name": "Acabou Chorare - Novos Baianos Se Encontram (Ao Vivo)",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "1lIjoo7FJkEu36x6W69VfX",
+            "name": "Novos Baianos",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "3h6u6HcBlQraLoomVTuAZA",
+            "name": "Novos Baianos F.C.",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "2Q76MOA6Hs8KPk3brm8V6I",
+            "name": "Dois Momentos",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "6bcuJYe1ykXTxNhmbAcZYv",
+            "name": "Baiano e os Novos Caetanos (Ao Vivo)",
+            "artists": [
+              "Baiano E Os Novos Caetanos"
+            ]
+          },
+          {
+            "id": "1RBORtbwQzlPBgcYXErnZz",
+            "name": "Enciclopédia Musical Brasileira",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "6R4gL2dyrbGpmgBOH9kvci",
+            "name": "Farol da Barra",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "1g7A2Bmagu0IelCeIYDF2k",
+            "name": "Vamos Pro Mundo",
+            "artists": [
+              "Novos Baianos"
+            ]
+          },
+          {
+            "id": "0qiXOkJRFqDLFppLNobKPG",
+            "name": "Chega de saudade by João Gilberto",
+            "artists": [
+              "João Gilberto"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "leading ellipsis",
+    "title": "...luxembourg",
+    "artists": [
+      {
+        "name": "The Bluetones"
+      }
+    ],
+    "want_id": "6wg4Q3fXYHVYSNPWnfGU3y",
+    "want_name": "Luxembourg",
+    "searches": [
+      {
+        "artist": "The Bluetones",
+        "title": "luxembourg",
+        "results": [
+          {
+            "id": "6wg4Q3fXYHVYSNPWnfGU3y",
+            "name": "Luxembourg",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "5vszOJhLcazCCvGHBXIzLT",
+            "name": "Luxembourg (Deluxe)",
+            "artists": [
+              "The Bluetones"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "The Bluetones",
+        "title": "luxembourg",
+        "free_text": true,
+        "results": [
+          {
+            "id": "6wg4Q3fXYHVYSNPWnfGU3y",
+            "name": "Luxembourg",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "5vszOJhLcazCCvGHBXIzLT",
+            "name": "Luxembourg (Deluxe)",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "4Y1kBAxpJPxH8dQykSv9kz",
+            "name": "The Bluetones Collection",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "4ixZpm4Q9HNDtxtRQnjKPz",
+            "name": "The Bluetones",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "3R9Lp4s38Y9pMfcwG9YP27",
+            "name": "The Singles",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "4TLznkyFO4xBof2f4alxmQ",
+            "name": "Expecting To Fly",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "3O8wubr1cWNqmVzwK5JoJj",
+            "name": "Return To The Last Chance Saloon",
+            "artists": [
+              "The Bluetones"
+            ]
+          },
+          {
+            "id": "4WnodV9BrrFECJxQo56FrX",
+            "name": "The Bluebird of Happiness",
+            "artists": [
+              "Lotte Kestner"
+            ]
+          },
+          {
+            "id": "6OBFmLIhFDyB47qYfUfeE6",
+            "name": "Las Leyes De La Frontera (Banda Sonora Original)",
+            "artists": [
+              "Derby Motoreta’s Burrito Kachimba"
+            ]
+          },
+          {
+            "id": "2xfGPxcqCq8nslAio5wukV",
+            "name": "Hamabost Segundu",
+            "artists": [
+              "Burutik"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Various vs Various Artists",
+    "title": "Pulp Fiction (Music From The Motion Picture)",
+    "artists": [
+      {
+        "name": "Various"
+      }
+    ],
+    "want_id": "2Rosrqy5gnHaKLrh2ctnVq",
+    "want_name": "Pulp Fiction (Music From The Motion Picture)",
+    "searches": [
+      {
+        "artist": "",
+        "title": "Pulp Fiction",
+        "results": [
+          {
+            "id": "2Rosrqy5gnHaKLrh2ctnVq",
+            "name": "Pulp Fiction (Music From The Motion Picture)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "7xLdsBfpjLKYOObz9ZN5UD",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Alex Reece"
+            ]
+          },
+          {
+            "id": "58FwIN75cHAyjUT4r1m33M",
+            "name": "PULP FICTION",
+            "artists": [
+              "Hermano Salvaje"
+            ]
+          },
+          {
+            "id": "3Baf8knNMpFIN0Rb3QSH4C",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Cartel Mcs"
+            ]
+          },
+          {
+            "id": "1nmvXmcsibqc4ft2Po5pKk",
+            "name": "Pulp Fiction \u0026 Chill",
+            "artists": [
+              "The Remix Station",
+              "Chill Bros Studios",
+              "The Rolling Beats"
+            ]
+          },
+          {
+            "id": "1B8n3CSfYXXUFIVB2jjrkR",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Lane Michael"
+            ]
+          },
+          {
+            "id": "31GmayPcg6iRrEO9iQ4MS6",
+            "name": "Son Of A Preacher Man (From ''Pulp Fiction'') [Slowed Down]",
+            "artists": [
+              "Speed Geek"
+            ]
+          },
+          {
+            "id": "44sH9c5OGpLFPBOlbpzTOf",
+            "name": "Pulp Fiction/Chill Pill",
+            "artists": [
+              "Alex Reece"
+            ]
+          },
+          {
+            "id": "2VFpBHVABcqaUMXbozr1BZ",
+            "name": "Pulp Fiction",
+            "artists": [
+              "VCC Left Hand",
+              "Willistic"
+            ]
+          },
+          {
+            "id": "3mjsm77aIP6wB8ZLU5r2Yn",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Gabriele Agostino",
+              "Gosts"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "",
+        "title": "Pulp Fiction",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2Rosrqy5gnHaKLrh2ctnVq",
+            "name": "Pulp Fiction (Music From The Motion Picture)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "58FwIN75cHAyjUT4r1m33M",
+            "name": "PULP FICTION",
+            "artists": [
+              "Hermano Salvaje"
+            ]
+          },
+          {
+            "id": "5n47Dui0H3pGpZSOxITmoq",
+            "name": "Grease (The Original Motion Picture Soundtrack)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "3Baf8knNMpFIN0Rb3QSH4C",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Cartel Mcs"
+            ]
+          },
+          {
+            "id": "4pFfvZt1riTaIWzkHFfmsF",
+            "name": "Reservoir Dogs (Original Motion Picture Soundtrack)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "1B8n3CSfYXXUFIVB2jjrkR",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Lane Michael"
+            ]
+          },
+          {
+            "id": "7xLdsBfpjLKYOObz9ZN5UD",
+            "name": "Pulp Fiction",
+            "artists": [
+              "Alex Reece"
+            ]
+          },
+          {
+            "id": "5NfVMqsaN3moFyiLPV7pjB",
+            "name": "Pulp Fiction Vs Reservoir Dogs",
+            "artists": [
+              "The Academy Allstars"
+            ]
+          },
+          {
+            "id": "3ly9T2L4pqTZijFgQssd3x",
+            "name": "Different Class",
+            "artists": [
+              "Pulp"
+            ]
+          },
+          {
+            "id": "5oEdjJV5w3M9Odc7y2pWS1",
+            "name": "A Puerta Cerrada",
+            "artists": [
+              "Fito y Fitipaldis"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Various vs Various Artists; comma and suffix on Spotify",
+    "title": "Edo Funk Explosion Vol. 1",
+    "artists": [
+      {
+        "name": "Various"
+      }
+    ],
+    "want_id": "3sISwYQiZ33iRs0Urm43fO",
+    "want_name": "Edo Funk Explosion, Vol. 1 (Analog Africa No. 31)",
+    "searches": [
+      {
+        "artist": "",
+        "title": "Edo Funk Explosion Vol. 1",
+        "results": [
+          {
+            "id": "3sISwYQiZ33iRs0Urm43fO",
+            "name": "Edo Funk Explosion, Vol. 1 (Analog Africa No. 31)",
+            "artists": [
+              "Various Artists"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "",
+        "title": "Edo Funk Explosion Vol. 1",
+        "free_text": true,
+        "results": [
+          {
+            "id": "3sISwYQiZ33iRs0Urm43fO",
+            "name": "Edo Funk Explosion, Vol. 1 (Analog Africa No. 31)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "1L2kODY4rShKP0phbzgys3",
+            "name": "FUNK ABNORMAL",
+            "artists": [
+              "DJ V12",
+              "SXID"
+            ]
+          },
+          {
+            "id": "2fHFnLsi0L8ATwAJclQYH4",
+            "name": "FUNK CONTRA",
+            "artists": [
+              "Dj Samir",
+              "Nulteex",
+              "Zericxxn"
+            ]
+          },
+          {
+            "id": "3D2j7JQjj9Kjc8sOfikmV6",
+            "name": "Montagem Melodia Explosiva",
+            "artists": [
+              "Vermillion",
+              "ICEDMANE",
+              "DYSMANE"
+            ]
+          },
+          {
+            "id": "1MGg8o2nEQ8qSPvgUlyFOF",
+            "name": "Evolving",
+            "artists": [
+              "Auric Sensation"
+            ]
+          },
+          {
+            "id": "3wy0HOHNUMoKXWL2nk6rif",
+            "name": "EVOLUTION FUNK VOL. II",
+            "artists": [
+              "EVO"
+            ]
+          },
+          {
+            "id": "5ovGDLTjcoDsHT0Ss9sYR3",
+            "name": "ECOS DO ABISMO",
+            "artists": [
+              "Flame Runner",
+              "ZIMXN"
+            ]
+          },
+          {
+            "id": "5GRdiqsdVuVsyKLsFd18Qh",
+            "name": "Extinction Funk",
+            "artists": [
+              "DYGO"
+            ]
+          },
+          {
+            "id": "4rnF0CIbr0nk9IUtHe8rKf",
+            "name": "Explosive EP",
+            "artists": [
+              "Boxer",
+              "RYTERBAND"
+            ]
+          },
+          {
+            "id": "2gskRGhSjJAizQiQ5M4P5v",
+            "name": "EXPRESSIONS",
+            "artists": [
+              "edapollo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Cyrillic title and artist name variation in Latin script",
+    "title": "Этажи = Etazhi",
+    "artists": [
+      {
+        "name": "Молчат Дома"
+      },
+      {
+        "name": "Молчат Дома",
+        "anv": "Molchat Doma"
+      }
+    ],
+    "want_id": "1FHREwXgTQvqiG8q5KlRzc",
+    "want_name": "Этажи",
+    "searches": [
+      {
+        "artist": "Молчат Дома",
+        "title": "Этажи",
+        "results": null
+      },
+      {
+        "artist": "Молчат Дома",
+        "title": "Etazhi",
+        "results": null
+      },
+      {
+        "artist": "Молчат Дома",
+        "title": "Этажи",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1FHREwXgTQvqiG8q5KlRzc",
+            "name": "Этажи",
+            "artists": [
+              "Molchat Doma"
+            ]
+          },
+          {
+            "id": "5JLoR1neszuPXlDwOSffYh",
+            "name": "С крыш наших домов",
+            "artists": [
+              "Molchat Doma"
+            ]
+          },
+          {
+            "id": "6t8UZ2Viz90yzOrvXTD6mX",
+            "name": "Звезды",
+            "artists": [
+              "Molchat Doma"
+            ]
+          },
+          {
+            "id": "7G4e1SnkTSJ8rKt6vlEazL",
+            "name": "Этажи",
+            "artists": [
+              "дипинс"
+            ]
+          },
+          {
+            "id": "40R8mdc7vde5T0j3HxlAln",
+            "name": "Силуети",
+            "artists": [
+              "SadSvit",
+              "СТРУКТУРА ЩАСТЯ"
+            ]
+          },
+          {
+            "id": "3P8ZTCJpMhitg1ay4gKFhS",
+            "name": "Этажи",
+            "artists": [
+              "Дорогой Дневник"
+            ]
+          },
+          {
+            "id": "7I9n0t27YMnNqf8pIfTG9z",
+            "name": "Monument",
+            "artists": [
+              "Molchat Doma"
+            ]
+          },
+          {
+            "id": "7GEi9qAojH5FLYKIP4W3YO",
+            "name": "Обратный отсчёт (The Best)",
+            "artists": [
+              "Vremya i Steklo"
+            ]
+          },
+          {
+            "id": "4hIwbs26xKUWXO83Y8mU8W",
+            "name": "Небо",
+            "artists": [
+              "SadSvit"
+            ]
+          },
+          {
+            "id": "0Wn5sHYtC7vPPX0n2AVJmF",
+            "name": "Cassette",
+            "artists": [
+              "SadSvit"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "The Seatbelts vs SEATBELTS; only free text finds it",
+    "title": "Cowboy Bebop (Original Series Soundtrack)",
+    "artists": [
+      {
+        "name": "The Seatbelts",
+        "anv": "Seatbelts"
+      }
+    ],
+    "want_id": "1XoE7ZirQ3gjxq8HIzTJU9",
+    "want_name": "COWBOY BEBOP (Original Motion Picture Soundtrack)",
+    "searches": [
+      {
+        "artist": "The Seatbelts",
+        "title": "Cowboy Bebop",
+        "results": null
+      },
+      {
+        "artist": "The Seatbelts",
+        "title": "Cowboy Bebop",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2RQPHIImcaZaJBmptZAY9A",
+            "name": "COWBOY BEBOP Tank! the! Best!",
+            "artists": [
+              "SEATBELTS",
+              "Mai Yamane"
+            ]
+          },
+          {
+            "id": "1XoE7ZirQ3gjxq8HIzTJU9",
+            "name": "COWBOY BEBOP (Original Motion Picture Soundtrack)",
+            "artists": [
+              "SEATBELTS"
+            ]
+          },
+          {
+            "id": "0T6kr1nCzOFwVP1n4OZZnf",
+            "name": "COWBOY BEBOP Soundtrack From The Netflix Series",
+            "artists": [
+              "SEATBELTS"
+            ]
+          },
+          {
+            "id": "2SbsHoRRluNXIhtSWdEuV1",
+            "name": "Tank! (from the Netflix Series, Cowboy Bebop) [Steve Aoki Remixes]",
+            "artists": [
+              "SEATBELTS",
+              "Steve Aoki"
+            ]
+          },
+          {
+            "id": "539jKDvQomLMWGBEkjyTWX",
+            "name": "COWBOY BEBOP (Soundtrack from the Netflix Series)",
+            "artists": [
+              "SEATBELTS"
+            ]
+          },
+          {
+            "id": "0OI4ecYmvVp2LHrLQJG8id",
+            "name": "COWBOY BEBOP - Knockin' on Heaven's Door (Original Motion Picture Soundtrack - Future Blues)",
+            "artists": [
+              "SEATBELTS"
+            ]
+          },
+          {
+            "id": "0J2DObt0HybwYP91obpHRy",
+            "name": "COWBOY BEBOP Vitaminless",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "4MhCKW36bndX2VMQ8qYMv1",
+            "name": "COWBOY BEBOP (Original Motion Picture Soundtrack 3 - Blue)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "4GeRMwOn7610GFgQ49Y9qd",
+            "name": "COWBOY BEBOP (Original Motion Picture Soundtrack 2 - No Disc)",
+            "artists": [
+              "Various Artists"
+            ]
+          },
+          {
+            "id": "4MwdSZiKJfRCQO0t2504CE",
+            "name": "Cowboy Bebop",
+            "artists": [
+              "Dri"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "Spotify title has a suffix; Discogs title prefixes the artist",
+    "title": "Lou Reed Live - Take No Prisoners",
+    "artists": [
+      {
+        "name": "Lou Reed"
+      }
+    ],
+    "want_id": "7MXvLFQMlf0GZS4o5icfiu",
+    "want_name": "Take No Prisoners - Live",
+    "searches": [
+      {
+        "artist": "Lou Reed",
+        "title": "Lou Reed Live - Take No Prisoners",
+        "results": null
+      },
+      {
+        "artist": "Lou Reed",
+        "title": "Lou Reed Live - Take No Prisoners",
+        "free_text": true,
+        "results": [
+          {
+            "id": "7MXvLFQMlf0GZS4o5icfiu",
+            "name": "Take No Prisoners - Live",
+            "artists": [
+              "Lou Reed"
+            ]
+          },
+          {
+            "id": "7ibv6MJHfkq0al0QRmoCd6",
+            "name": "Rock 'n' Roll Animal (Live)",
+            "artists": [
+              "Lou Reed"
+            ]
+          },
+          {
+            "id": "5SqbMEyAt8332ISGiLX0St",
+            "name": "Transformer",
+            "artists": [
+              "Lou Reed"
+            ]
+          },
+          {
+            "id": "2ujzADWoLeEejykOuNWy4R",
+            "name": "Lou Reed",
+            "artists": [
+              "Lou Reed"
+            ]
+          },
+          {
+            "id": "7xGqf9DddW89cg7m6zX88t",
+            "name": "New York",
+            "artists": [
+              "Lou Reed"
+            ]
+          },
+          {
+            "id": "3qrRrzn51B9wdZVLW8owTP",
+            "name": "New York (Deluxe Edition)",
+            "artists": [
+              "Lou Reed"
+            ]
+          },
+          {
+            "id": "4xwx0x7k6c5VuThz5qVqmV",
+            "name": "The Velvet Underground \u0026 Nico 45th Anniversary",
+            "artists": [
+              "The Velvet Underground",
+              "Nico"
+            ]
+          },
+          {
+            "id": "2wrHaulTgqqkVKx0k7Kq4r",
+            "name": "Crime Of The Century (Remastered)",
+            "artists": [
+              "Supertramp"
+            ]
+          },
+          {
+            "id": "0LnGhdkTo5SEoIosiydUaR",
+            "name": "Paris",
+            "artists": [
+              "Supertramp"
+            ]
+          },
+          {
+            "id": "5ZPvG6hav71Uqmlgs85xbE",
+            "name": "A Space in Time (Deluxe Version)",
+            "artists": [
+              "Ten Years After"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "self-titled: the unquoted album:/artist: filters find nothing",
+    "title": "Tin Machine",
+    "artists": [
+      {
+        "name": "Tin Machine"
+      }
+    ],
+    "want_id": "0juQn8RD24F8sPnSWMZdls",
+    "want_name": "Tin Machine",
+    "searches": [
+      {
+        "artist": "Tin Machine",
+        "title": "Tin Machine",
+        "results": [
+          {
+            "id": "0juQn8RD24F8sPnSWMZdls",
+            "name": "Tin Machine",
+            "artists": [
+              "Tin Machine"
+            ]
+          },
+          {
+            "id": "6JtlikUJIez1Sq9GcCDuK2",
+            "name": "Tin Machine E.P.",
+            "artists": [
+              "Tin Machine"
+            ]
+          },
+          {
+            "id": "4yFzGldqhaXaZsOAab1oUh",
+            "name": "Tiny Machines",
+            "artists": [
+              "Tiny Machines"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Tin Machine",
+        "title": "Tin Machine",
+        "free_text": true,
+        "results": [
+          {
+            "id": "0juQn8RD24F8sPnSWMZdls",
+            "name": "Tin Machine",
+            "artists": [
+              "Tin Machine"
+            ]
+          },
+          {
+            "id": "0wj9tyvYBwocEY6pElUSXa",
+            "name": "Dreams Of The Machine",
+            "artists": [
+              "Tinlicker",
+              "Hero Baldwin"
+            ]
+          },
+          {
+            "id": "0ZlhtrhcIzPbl42X6FsA2l",
+            "name": "TINTIAO",
+            "artists": [
+              "Machine"
+            ]
+          },
+          {
+            "id": "23UvSDtOnsNlc7NxvtRzAU",
+            "name": "Dreams Of The Machine (Extended Mixes)",
+            "artists": [
+              "Tinlicker"
+            ]
+          },
+          {
+            "id": "4Q7PPJIC7lNEYcTll1d8zG",
+            "name": "The Machine’s Gears (V.1)",
+            "artists": [
+              "Tings are Weird"
+            ]
+          },
+          {
+            "id": "6JtlikUJIez1Sq9GcCDuK2",
+            "name": "Tin Machine E.P.",
+            "artists": [
+              "Tin Machine"
+            ]
+          },
+          {
+            "id": "3uiJaOfMWmP93uOqzcK2LA",
+            "name": "Live at La Cigale, Paris, 25th June, 1989",
+            "artists": [
+              "Tin Machine"
+            ]
+          },
+          {
+            "id": "1sh6E8cJ0BOG5aN4jQ1MiK",
+            "name": "ZOOM",
+            "artists": [
+              "Machinedrum",
+              "Tinashe"
+            ]
+          },
+          {
+            "id": "4PgFX2pZCtJZ6UHjgrZfxf",
+            "name": "TICKING (Slowed and Sped Up Versions)",
+            "artists": [
+              "TIN"
+            ]
+          },
+          {
+            "id": "4oyESIN6Iuu8cBwJ7q9p60",
+            "name": "Time Machine",
+            "artists": [
+              "Pello Esso"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "duo credited as separate artists on Spotify",
+    "title": "Déjà Vu",
+    "artists": [
+      {
+        "name": "Lincoln Olivetti \u0026 Robson Jorge",
+        "anv": "Robson Jorge \u0026 Lincoln Olivetti"
+      }
+    ],
+    "want_id": "5l8NVoBMOuDYPIbqz8uBoQ",
+    "want_name": "Déjà Vu",
+    "searches": [
+      {
+        "artist": "Lincoln Olivetti \u0026 Robson Jorge",
+        "title": "Déjà Vu",
+        "results": null
+      },
+      {
+        "artist": "Robson Jorge \u0026 Lincoln Olivetti",
+        "title": "Déjà Vu",
+        "results": null
+      },
+      {
+        "artist": "Lincoln Olivetti \u0026 Robson Jorge",
+        "title": "Déjà Vu",
+        "free_text": true,
+        "results": [
+          {
+            "id": "5l8NVoBMOuDYPIbqz8uBoQ",
+            "name": "Déjà Vu",
+            "artists": [
+              "Lincoln Olivetti",
+              "Robson Jorge"
+            ]
+          },
+          {
+            "id": "23YsJH4l99KmP9OLXIwsaM",
+            "name": "Robson Jorge e Lincoln Olivetti",
+            "artists": [
+              "Robson Jorge",
+              "Lincoln Olivetti"
+            ]
+          },
+          {
+            "id": "08OnTqwrE1gv91uoTI8OBV",
+            "name": "Back to Love",
+            "artists": [
+              "Lincoln Jesser"
+            ]
+          },
+          {
+            "id": "75kSQXvLMJh5TsK65zGkOg",
+            "name": "Abbey Lincoln's Affair... A Story Of A Girl In Love (Expanded Edition)",
+            "artists": [
+              "Abbey Lincoln"
+            ]
+          },
+          {
+            "id": "3lFNDT8Ddz3PJ8uyUTGbl5",
+            "name": "Lincoln",
+            "artists": [
+              "They Might Be Giants"
+            ]
+          },
+          {
+            "id": "2197TH5e4lrSiZvYUPh3YE",
+            "name": "Think (About It)",
+            "artists": [
+              "Lyn Collins"
+            ]
+          },
+          {
+            "id": "30dvl4yoyFJjNFDqcsG9xT",
+            "name": "Forget Me Not",
+            "artists": [
+              "René Aubry"
+            ]
+          },
+          {
+            "id": "5auWOjG5DsSccVLD9qqjd0",
+            "name": "The End Of The World",
+            "artists": [
+              "Julie London"
+            ]
+          },
+          {
+            "id": "6MinQE3GG7Xb9GWrOoAWEz",
+            "name": "Today And Tomorrow",
+            "artists": [
+              "McCoy Tyner"
+            ]
+          },
+          {
+            "id": "6zPVBhAWvUpPkfkMpbyBq0",
+            "name": "Victory",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "before: matched Chet Baker Sings on the single shared word chet",
+    "title": "Chet",
+    "artists": [
+      {
+        "name": "Chet Baker"
+      }
+    ],
+    "want_id": "2d1FwcwFImszirBMuVlWwO",
+    "want_name": "Chet (Mono)",
+    "searches": [
+      {
+        "artist": "Chet Baker",
+        "title": "Chet",
+        "results": [
+          {
+            "id": "5JJ779nrbHx0KB2lBrMMa4",
+            "name": "Chet Baker Sings",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1N1slntg5Bz5fe9S5S1R3t",
+            "name": "My Funny Valentine: The Best Of Chet Baker",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "72e9cK7pld3vk8Ic1XVwMu",
+            "name": "Chet Baker Quartet Vol. 2 (Chet Baker in Paris Vol. 2)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "7HFvgWxtZA8orDNNTO6WHM",
+            "name": "The Trumpet Artistry Of Chet Baker",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "05GsIfSvuy3bSY5EodA0Cc",
+            "name": "Chet Baker Sings: It Could Happen To You [Original Jazz Classics Remasters] (OJC Remaster)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "2d1FwcwFImszirBMuVlWwO",
+            "name": "Chet (Mono)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "6NVtIIsVMTuphtcAN9FxCc",
+            "name": "Chet Baker Sings And Plays (Remastered 2004)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1MlU3WEMLbxw9d4B08AptQ",
+            "name": "Chet (Keepnews Collection)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "5rb3LlPlS4L3qPHwxRVUML",
+            "name": "Let's Get Lost: The Best Of Chet Baker Sings",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1YYIF3D8z28wRfTTXwvkUD",
+            "name": "Chet In Paris: Everything Happens To Me - The Complete Barclay Recording Vol. 2",
+            "artists": [
+              "Chet Baker"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Chet Baker",
+        "title": "Chet",
+        "free_text": true,
+        "results": [
+          {
+            "id": "2d1FwcwFImszirBMuVlWwO",
+            "name": "Chet (Mono)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1MlU3WEMLbxw9d4B08AptQ",
+            "name": "Chet (Keepnews Collection)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1YpSrox7LYGq9HVxDY49SR",
+            "name": "Baker's Holiday",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "6NVtIIsVMTuphtcAN9FxCc",
+            "name": "Chet Baker Sings And Plays (Remastered 2004)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "5JJ779nrbHx0KB2lBrMMa4",
+            "name": "Chet Baker Sings",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "72e9cK7pld3vk8Ic1XVwMu",
+            "name": "Chet Baker Quartet Vol. 2 (Chet Baker in Paris Vol. 2)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "05GsIfSvuy3bSY5EodA0Cc",
+            "name": "Chet Baker Sings: It Could Happen To You [Original Jazz Classics Remasters] (OJC Remaster)",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1N1slntg5Bz5fe9S5S1R3t",
+            "name": "My Funny Valentine: The Best Of Chet Baker",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "1YYIF3D8z28wRfTTXwvkUD",
+            "name": "Chet In Paris: Everything Happens To Me - The Complete Barclay Recording Vol. 2",
+            "artists": [
+              "Chet Baker"
+            ]
+          },
+          {
+            "id": "3b2s2A8DPISbaQNxhrEsGQ",
+            "name": "Undercurrent",
+            "artists": [
+              "Bill Evans",
+              "Jim Hall"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "prefer the album over Some Girls: Live In Texas '78",
+    "title": "Some Girls",
+    "artists": [
+      {
+        "name": "The Rolling Stones"
+      }
+    ],
+    "want_id": "1Jv2AqzhgsduUik2p4k3cS",
+    "want_name": "Some Girls",
+    "searches": [
+      {
+        "artist": "The Rolling Stones",
+        "title": "Some Girls",
+        "results": [
+          {
+            "id": "6GXsWYpplfx8n7b1OMlU7n",
+            "name": "Some Girls: Live In Texas '78",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "1Jv2AqzhgsduUik2p4k3cS",
+            "name": "Some Girls",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6FjXxl9VLURGuubdXUn2J3",
+            "name": "Some Girls (Deluxe Version)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "The Rolling Stones",
+        "title": "Some Girls",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1Jv2AqzhgsduUik2p4k3cS",
+            "name": "Some Girls",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6FjXxl9VLURGuubdXUn2J3",
+            "name": "Some Girls (Deluxe Version)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6GXsWYpplfx8n7b1OMlU7n",
+            "name": "Some Girls: Live In Texas '78",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6eKCO5VFJB1zhIhkTutyhh",
+            "name": "Some Girls (In the Style of the Rolling Stones) [Performance Track with Demonstration Vocals]",
+            "artists": [
+              "Done Again"
+            ]
+          },
+          {
+            "id": "0ZVb7BLZuvx9ZZebd9i3lu",
+            "name": "She's A Rainbow / Dandelion / We Love You",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "5i7yJ9p2jNWvz6y8ZGxhpg",
+            "name": "The Karaoke Channel - Sing Some Girls Like the Rolling Stones",
+            "artists": [
+              "The Karaoke Channel"
+            ]
+          },
+          {
+            "id": "1bp4Aq0SnjhifrYaKbfSdS",
+            "name": "Honky Tonk Women / You Can't Always Get What You Want",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "15XNBzVWARPMlu0sEbfBjJ",
+            "name": "Tattoo You (2009 Re-Mastered)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "72qrnM4yUNMDDlWiqKc8iY",
+            "name": "Aftermath",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6OHri5qNxwCdVSdyCslspd",
+            "name": "Beggars Banquet (50th Anniversary Edition)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "prefer the album over Blur: The Best Of",
+    "title": "Blur",
+    "artists": [
+      {
+        "name": "Blur"
+      }
+    ],
+    "want_id": "3VyHgnHE4cp7YuU7skzuJ2",
+    "want_name": "Blur",
+    "searches": [
+      {
+        "artist": "Blur",
+        "title": "Blur",
+        "results": [
+          {
+            "id": "1bgkxe4t0HNeLn9rhrx79x",
+            "name": "Blur: The Best Of",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "4s4QIAQ1gpnuGWT5KZKjtr",
+            "name": "All the People... Blur Live at Hyde Park 02/07/2009",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "7HvIrSkKGJCzd8AKyjTJ6Q",
+            "name": "Blur (Special Edition)",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "3VyHgnHE4cp7YuU7skzuJ2",
+            "name": "Blur",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "0MWNW10PGc7B34rUlieIj6",
+            "name": "Midlife: A Beginner's Guide to Blur",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "2o5is1ISBqnpiUkuv2HE3q",
+            "name": "Right Now (Na Na Na) (Blura \u0026 KHAERIS Remix)",
+            "artists": [
+              "Blura",
+              "KHAERIS"
+            ]
+          },
+          {
+            "id": "3Ss6jdoUf57GURcDMNyD00",
+            "name": "All the People... Blur Live at Hyde Park 03/07/2009",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "1CdRY2qmv30cP9GhrJMxaQ",
+            "name": "Blurred Lines",
+            "artists": [
+              "Total Blurred"
+            ]
+          },
+          {
+            "id": "0eI7DNGtlzqQfisyB5AJVN",
+            "name": "Blurt + Singles",
+            "artists": [
+              "Blurt"
+            ]
+          },
+          {
+            "id": "5KpyQWvSdg1Y8FEBH6qrEU",
+            "name": "Blurred Lines",
+            "artists": [
+              "Blurred Lines"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Blur",
+        "title": "Blur",
+        "free_text": true,
+        "results": [
+          {
+            "id": "7HvIrSkKGJCzd8AKyjTJ6Q",
+            "name": "Blur (Special Edition)",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "53PwWco0l80jhMe1C2V4qx",
+            "name": "Blur Blur",
+            "artists": [
+              "9dfonia"
+            ]
+          },
+          {
+            "id": "1bgkxe4t0HNeLn9rhrx79x",
+            "name": "Blur: The Best Of",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "2R2NYvIIM7l2gaq0WIKqK5",
+            "name": "Blur Blur",
+            "artists": [
+              "Boom Boom Cash"
+            ]
+          },
+          {
+            "id": "20qGNjX0RZn9jRQkiMYnkF",
+            "name": "Blur Blur Burn",
+            "artists": [
+              "KILONOVA"
+            ]
+          },
+          {
+            "id": "6xEkTvDUawjeuciOC265oe",
+            "name": "Langit kota blur-blur",
+            "artists": [
+              "Anoza Bramantya"
+            ]
+          },
+          {
+            "id": "59pyVyG2QD305GRogGw51N",
+            "name": "Black blur blur primal privacy (feat. KAFU)",
+            "artists": [
+              "NaNaEm"
+            ]
+          },
+          {
+            "id": "3VyHgnHE4cp7YuU7skzuJ2",
+            "name": "Blur",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "5YuZ4DjvtZBywtIbHIqtGJ",
+            "name": "13",
+            "artists": [
+              "Blur"
+            ]
+          },
+          {
+            "id": "68P7oIUK327pt5tDIZJd63",
+            "name": "Think Tank (Special Edition)",
+            "artists": [
+              "Blur"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "must not match the album The Doors: only \"the\" is shared once the artist is left out",
+    "title": "The Mosquito / It Slipped My Mind",
+    "artists": [
+      {
+        "name": "The Doors"
+      }
+    ],
+    "want_id": "",
+    "searches": [
+      {
+        "artist": "The Doors",
+        "title": "The Mosquito / It Slipped My Mind",
+        "results": null
+      },
+      {
+        "artist": "The Doors",
+        "title": "The Mosquito",
+        "results": null
+      },
+      {
+        "artist": "The Doors",
+        "title": "The Mosquito / It Slipped My Mind",
+        "free_text": true,
+        "results": [
+          {
+            "id": "3OIjlStgBVQfGjkiftDAZp",
+            "name": "The Future Starts Here: The Essential Doors Hits",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "1jWmEhn3ggaL6isoyLfwBn",
+            "name": "The Doors",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "6v5IVMmY1IvWtbfnQoiFSf",
+            "name": "Strange Days",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "7IKUTIc9UWuVngyGPtqNHS",
+            "name": "L.A. Woman",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "6AFLOkpJjFF652jevcSOZX",
+            "name": "Morrison Hotel",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "0qZTwrunzX3LG45PvRghmh",
+            "name": "Waiting for the Sun",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "44rCgxcyCycEQybZn793dz",
+            "name": "Morrison Hotel (50th Anniversary Deluxe Edition)",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "5zJ5Hz4a5OACoowuL3x86m",
+            "name": "L.A. Woman (50th Anniversary Deluxe Edition)",
+            "artists": [
+              "The Doors"
+            ]
+          },
+          {
+            "id": "7zJzNs8eVgbkVVSQSwKRtx",
+            "name": "The Head On The Door",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "2jnV6ytZOmt71iEC5xHEYz",
+            "name": "Lust For Life",
+            "artists": [
+              "Iggy Pop"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "must not match another compilation named Three of a Kind",
+    "title": "Three Of A Kind (3 Top Stars Of Country \u0026 Western)",
+    "artists": [
+      {
+        "name": "Webb Pierce"
+      },
+      {
+        "name": "T. Texas Tyler"
+      },
+      {
+        "name": "Patsy Cline"
+      }
+    ],
+    "want_id": "",
+    "searches": [
+      {
+        "artist": "Webb Pierce",
+        "title": "Three Of A Kind",
+        "results": null
+      },
+      {
+        "artist": "Webb Pierce",
+        "title": "Three Of A Kind",
+        "free_text": true,
+        "results": [
+          {
+            "id": "686iSLdPlbjqKWxNLNpd6O",
+            "name": "Three of a Kind: Tennessee Ernie Ford, Webb Pierce, Faron Young",
+            "artists": [
+              "Tennessee Ernie Ford",
+              "Webb Pierce",
+              "Faron Young"
+            ]
+          },
+          {
+            "id": "2e2yvaPMXSeYQVrwi5oiKk",
+            "name": "Three of a Kind: Hank Locklin, Sonny James, Webb Pierce",
+            "artists": [
+              "Hank Locklin",
+              "Sonny James",
+              "Webb Pierce"
+            ]
+          },
+          {
+            "id": "5V1BocKUKyUiX1Scs6oZLh",
+            "name": "Beyond the Willow Tree",
+            "artists": [
+              "Cleveland Francis"
+            ]
+          },
+          {
+            "id": "21859vPYdd9HNQaTEzonaO",
+            "name": "Hate Being Alone",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "14ZZlFOhxNjKaxEM0ZUFaY",
+            "name": "No Second",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "35fZfFL5VmAnzDkPjHxHbU",
+            "name": "Badman Ting",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "7qgu6XQNCMjsgm5S629cZY",
+            "name": "I Want You",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "1Qa9pNEzsCcI1EqVmQeIqQ",
+            "name": "Outside",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "2z80KrArS66My84E5XgFts",
+            "name": "Numbers",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          },
+          {
+            "id": "6zPVBhAWvUpPkfkMpbyBq0",
+            "name": "Victory",
+            "artists": [
+              "Mark Dwyer"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "must not match the box set Time Will Reveal: The Complete Motown Albums",
+    "title": "Time Will Reveal / I Like It",
+    "artists": [
+      {
+        "name": "DeBarge"
+      }
+    ],
+    "want_id": "",
+    "searches": [
+      {
+        "artist": "DeBarge",
+        "title": "Time Will Reveal / I Like It",
+        "results": null
+      },
+      {
+        "artist": "DeBarge",
+        "title": "Time Will Reveal",
+        "results": [
+          {
+            "id": "0f9Evr9dsAa4L718CZf86s",
+            "name": "Time Will Reveal: The Complete Motown Albums",
+            "artists": [
+              "DeBarge"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "DeBarge",
+        "title": "Time Will Reveal / I Like It",
+        "free_text": true,
+        "results": [
+          {
+            "id": "0f9Evr9dsAa4L718CZf86s",
+            "name": "Time Will Reveal: The Complete Motown Albums",
+            "artists": [
+              "DeBarge"
+            ]
+          },
+          {
+            "id": "3jMsGvImaL1YxiTxNNIvvB",
+            "name": "I Like It Like That",
+            "artists": [
+              "Pete Rodriguez"
+            ]
+          },
+          {
+            "id": "3bWGJhISahvGQnLJ2ZQKvo",
+            "name": "I Like It Like That (Salt \u0026 Pepper Remix By Bobby Marin)",
+            "artists": [
+              "Pete Rodriguez"
+            ]
+          },
+          {
+            "id": "46PZldXTxBwhThsTWxqQib",
+            "name": "I Like It",
+            "artists": [
+              "Van Snyder",
+              "VEGAS 86"
+            ]
+          },
+          {
+            "id": "4HUhOVgq3iJM2awJQtpAoW",
+            "name": "Good Time",
+            "artists": [
+              "Trace"
+            ]
+          },
+          {
+            "id": "1IiXciouxIfj0Y467zKvcu",
+            "name": "Rebirth",
+            "artists": [
+              "Danny Darko"
+            ]
+          },
+          {
+            "id": "3HUBOP2BWr8fieBmLVV2xu",
+            "name": "I Like It Like That",
+            "artists": [
+              "Stavros Martina",
+              "Chick Flix"
+            ]
+          },
+          {
+            "id": "4fSeCHsY6f1o4ccUxC7FRT",
+            "name": "I Like It Like That",
+            "artists": [
+              "Fcukers"
+            ]
+          },
+          {
+            "id": "5iSC7NEOelETzsJBZHa1TS",
+            "name": "I Like It",
+            "artists": [
+              "James Lacey",
+              "rawrbaby"
+            ]
+          },
+          {
+            "id": "78sV1WjheF8guFyKPZkx3z",
+            "name": "Another Check-in",
+            "artists": [
+              "The Pleasure Principle"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "prefer Closer over Closer (Collector's Edition)",
+    "title": "Closer",
+    "artists": [
+      {
+        "name": "Joy Division"
+      }
+    ],
+    "want_id": "0KBdfMTMxi0oD1oVqApTjr",
+    "want_name": "Closer",
+    "searches": [
+      {
+        "artist": "Joy Division",
+        "title": "Closer",
+        "results": [
+          {
+            "id": "1HnxC8MLDciii5LebJ09Ko",
+            "name": "Closer (Collector's Edition)",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "0KBdfMTMxi0oD1oVqApTjr",
+            "name": "Closer",
+            "artists": [
+              "Joy Division"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "Joy Division",
+        "title": "Closer",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1HnxC8MLDciii5LebJ09Ko",
+            "name": "Closer (Collector's Edition)",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "0KBdfMTMxi0oD1oVqApTjr",
+            "name": "Closer",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "6VzjVXqqOCptGlrrYHM9AR",
+            "name": "Joy Division's Unknown Pleasures \u0026 Closer, New Order's Movement (Live At the Roundhouse Camden)",
+            "artists": [
+              "Peter Hook and The Light"
+            ]
+          },
+          {
+            "id": "0p8Zy0wEzDYiFDcSt07UHe",
+            "name": "The Best Of",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "31HubeFCfFBKKPCMotpW1N",
+            "name": "Joy Division's Unknown Pleasures \u0026 Closer (Live At Hebden Bridge)",
+            "artists": [
+              "Peter Hook and The Light"
+            ]
+          },
+          {
+            "id": "7GcUbgCzpB3mLzeJzZHXD5",
+            "name": "Still (Collector's Edition)",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "0u0CJa9zwFbGSU8JWQYS5G",
+            "name": "Love Will Tear Us Apart",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "51BKPr5L8cGZGk9bl9Jf5L",
+            "name": "Transmission",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "33qkK1brpt6t8unIpeM2Oy",
+            "name": "Unknown Pleasures (Collector's Edition)",
+            "artists": [
+              "Joy Division"
+            ]
+          },
+          {
+            "id": "5Dgqy4bBg09Rdw7CQM545s",
+            "name": "Unknown Pleasures",
+            "artists": [
+              "Joy Division"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "St abbreviates Street",
+    "title": "Exile On Main St",
+    "artists": [
+      {
+        "name": "The Rolling Stones"
+      }
+    ],
+    "want_id": "5U4dnRZsfW8NmwBBkELFPh",
+    "want_name": "Exile On Main Street (2010 Re-Mastered)",
+    "searches": [
+      {
+        "artist": "The Rolling Stones",
+        "title": "Exile On Main St",
+        "results": [
+          {
+            "id": "5U4dnRZsfW8NmwBBkELFPh",
+            "name": "Exile On Main Street (2010 Re-Mastered)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "1D0PTM0bg7skufClSUOxTP",
+            "name": "Exile On Main Street (Deluxe Version)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "The Rolling Stones",
+        "title": "Exile On Main St",
+        "free_text": true,
+        "results": [
+          {
+            "id": "5U4dnRZsfW8NmwBBkELFPh",
+            "name": "Exile On Main Street (2010 Re-Mastered)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "1D0PTM0bg7skufClSUOxTP",
+            "name": "Exile On Main Street (Deluxe Version)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "0ACOqjq9mQuCZry2kj5zkB",
+            "name": "The Rolling Stones Singles Collection: The London Years",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "1bp4Aq0SnjhifrYaKbfSdS",
+            "name": "Honky Tonk Women / You Can't Always Get What You Want",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6jfU2DEetUUo8nmxrzwkhc",
+            "name": "Foreign Tongues",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "15XNBzVWARPMlu0sEbfBjJ",
+            "name": "Tattoo You (2009 Re-Mastered)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "72qrnM4yUNMDDlWiqKc8iY",
+            "name": "Aftermath",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "2Q5MwpTmtjscaS34mJFXQQ",
+            "name": "Out Of Our Heads",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "6OHri5qNxwCdVSdyCslspd",
+            "name": "Beggars Banquet (50th Anniversary Edition)",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          },
+          {
+            "id": "1Jv2AqzhgsduUik2p4k3cS",
+            "name": "Some Girls",
+            "artists": [
+              "The Rolling Stones"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "why": "prefer the album over the single Boys Don’t Cry (86 Mix)",
+    "title": "Boys Don't Cry",
+    "artists": [
+      {
+        "name": "The Cure"
+      }
+    ],
+    "want_id": "1jkKKIpXPmCFr7m815t8th",
+    "want_name": "Boys Don't Cry",
+    "searches": [
+      {
+        "artist": "The Cure",
+        "title": "Boys Don't Cry",
+        "results": [
+          {
+            "id": "5gVuFLvXh1tP2YR0hjs9w8",
+            "name": "Boys Don’t Cry (86 Mix)",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "1jkKKIpXPmCFr7m815t8th",
+            "name": "Boys Don't Cry",
+            "artists": [
+              "The Cure"
+            ]
+          }
+        ]
+      },
+      {
+        "artist": "The Cure",
+        "title": "Boys Don't Cry",
+        "free_text": true,
+        "results": [
+          {
+            "id": "1jkKKIpXPmCFr7m815t8th",
+            "name": "Boys Don't Cry",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "5gVuFLvXh1tP2YR0hjs9w8",
+            "name": "Boys Don’t Cry (86 Mix)",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "7E9BajZhckdVsZxoFc3NEw",
+            "name": "The Cure - Boys Don't Cry (Reproduction)",
+            "artists": [
+              "Done Again"
+            ]
+          },
+          {
+            "id": "7mov9VejM83YGPnekWiMvn",
+            "name": "Boys Don't Cry (In the Style of \"The Cure\") [Performance Track with Demonstration Vocals]",
+            "artists": [
+              "Done Again"
+            ]
+          },
+          {
+            "id": "0jYmAPQezr1aG75KerJCdG",
+            "name": "Three Imaginary Boys",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "3Z7NGeU84vMqephETn8hkg",
+            "name": "Boys Don't Cry (The Cure)",
+            "artists": [
+              "Los Cafres"
+            ]
+          },
+          {
+            "id": "6TljEEzfHl8a6N9XEOVWqp",
+            "name": "Boys Don't Cry (Unplugged Version) [Karaoke Version Originally Performed by The Cure]",
+            "artists": [
+              "Singer's Best"
+            ]
+          },
+          {
+            "id": "7zJzNs8eVgbkVVSQSwKRtx",
+            "name": "The Head On The Door",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "0aEL0zQ4XLuxQP0j7sLlS1",
+            "name": "Wish",
+            "artists": [
+              "The Cure"
+            ]
+          },
+          {
+            "id": "0KOhXClxQdLxMpLW7UCuNi",
+            "name": "Kiss Me Kiss Me Kiss Me",
+            "artists": [
+              "The Cure"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

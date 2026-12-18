@@ -479,3 +479,53 @@ func TestServiceUnauthorized(t *testing.T) {
 		t.Errorf("got %v, want %v", err, ErrSpotifyUnauthorized)
 	}
 }
+
+func TestSearchAlbumQuery(t *testing.T) {
+	tcs := []struct {
+		name  string
+		album entities.Album
+		want  string
+	}{
+		{
+			name:  "quotes filter values so every word belongs to the filter",
+			album: entities.Album{Artist: "Violent Femmes", Title: "Violent Femmes"},
+			want:  `album:"Violent Femmes" artist:"Violent Femmes"`,
+		},
+		{
+			name:  "drops quotes and apostrophes inside values",
+			album: entities.Album{Artist: "Bobby Womack", Title: `The Womack "Live" Don't Don’t`},
+			want:  `album:"The Womack Live Dont Dont" artist:"Bobby Womack"`,
+		},
+		{
+			name:  "leaves the artist out when empty",
+			album: entities.Album{Title: "Pulp Fiction"},
+			want:  `album:"Pulp Fiction"`,
+		},
+		{
+			name:  "free text has no filters",
+			album: entities.Album{Artist: "Os Novos Baianos", Title: "Acabou Chorare", FreeText: true},
+			want:  "Os Novos Baianos Acabou Chorare",
+		},
+	}
+
+	for _, tc := range tcs {
+		t.Run(tc.name, func(t *testing.T) {
+			stubClient := &StubSpotifyHTTPClient{Responses: []*http.Response{
+				{StatusCode: http.StatusOK, Body: io.NopCloser(bytes.NewBufferString(`{"albums": {"items": []}}`))},
+			}}
+			service := NewHTTPService(stubClient, NewMockContextProvider(&oauth2.Token{AccessToken: testAccessToken}, "wizzler"))
+
+			if _, err := service.SearchAlbum(context.Background(), tc.album); err != nil {
+				t.Fatalf("did not expect error, got %v", err)
+			}
+
+			query := stubClient.Requests[0].URL.Query()
+			if got := query.Get("q"); got != tc.want {
+				t.Errorf("got q %s, want %s", got, tc.want)
+			}
+			if got := query.Get("limit"); got != strconv.Itoa(searchLimit) {
+				t.Errorf("got limit %s, want %d", got, searchLimit)
+			}
+		})
+	}
+}

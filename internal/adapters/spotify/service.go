@@ -9,6 +9,7 @@ import (
 	"net/http"
 	"net/url"
 	"slices"
+	"strconv"
 	"strings"
 
 	httpClient "github.com/martiriera/discogs-spotify/internal/adapters/client"
@@ -34,6 +35,10 @@ const (
 	// Spotify Web API limits per request.
 	maxAlbumsPerGet = 20
 	maxTracksPerAdd = 100
+
+	// searchLimit is how many albums a search returns. More candidates cost
+	// nothing extra: it is still one request.
+	searchLimit = 10
 )
 
 func NewHTTPService(client httpClient.HTTPClient, contextProvider ports.ContextPort) *HTTPService {
@@ -43,10 +48,14 @@ func NewHTTPService(client httpClient.HTTPClient, contextProvider ports.ContextP
 	}
 }
 
+// SearchAlbum returns up to searchLimit albums that Spotify finds for album,
+// most relevant first.
 func (s *HTTPService) SearchAlbum(ctx context.Context, album entities.Album) ([]entities.SpotifyAlbumItem, error) {
-	query := "album:" + album.Title + " artist:" + album.Artist
-	encodedQuery := url.QueryEscape(query)
-	route := fmt.Sprintf("%s?q=%s&type=album&limit=4", basePath+"/search", encodedQuery)
+	params := url.Values{}
+	params.Set("q", searchQuery(album))
+	params.Set("type", "album")
+	params.Set("limit", strconv.Itoa(searchLimit))
+	route := basePath + "/search?" + params.Encode()
 
 	resp, err := doRequest[entities.SpotifySearchResponse](ctx, s, http.MethodGet, route, nil)
 	if err != nil {
@@ -54,11 +63,32 @@ func (s *HTTPService) SearchAlbum(ctx context.Context, album entities.Album) ([]
 	}
 
 	if len(resp.Albums.Items) == 0 {
-		fmt.Println("no album found for", album.Artist, album.Title)
 		return nil, nil
 	}
 
 	return resp.Albums.Items, nil
+}
+
+// filterValueReplacer removes the characters that break a quoted filter value.
+var filterValueReplacer = strings.NewReplacer(`"`, "", "'", "", "’", "", "‘", "")
+
+// searchQuery builds Spotify's q parameter. Filter values are quoted: unquoted,
+// only the first word belongs to the filter, so album:Violent Femmes
+// artist:Violent Femmes finds nothing while the quoted form finds the album.
+// Apostrophes are dropped from them: album:"Boys Don't Cry" misses the album
+// that album:"Boys Dont Cry" finds.
+func searchQuery(album entities.Album) string {
+	if album.FreeText {
+		return strings.TrimSpace(album.Artist + " " + album.Title)
+	}
+
+	title := filterValueReplacer.Replace(album.Title)
+	artist := filterValueReplacer.Replace(album.Artist)
+	query := `album:"` + title + `"`
+	if artist != "" {
+		query += ` artist:"` + artist + `"`
+	}
+	return query
 }
 
 func (s *HTTPService) GetUserID(ctx context.Context) (string, error) {
