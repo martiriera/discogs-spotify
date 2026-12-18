@@ -49,22 +49,36 @@ func (*DiscogsListResponse) GetPagination() DiscogsPagination {
 	return DiscogsPagination{}
 }
 
+// GetReleases returns the list's releases and masters. Artists and labels in
+// the list are left out: they are not albums.
 func (r *DiscogsListResponse) GetReleases() []DiscogsRelease {
-	releases := make([]DiscogsRelease, len(r.Items))
-	for i, item := range r.Items {
-		titleParts := strings.SplitN(item.DisplayTitle, " - ", 2)
-		artist := DiscogsArtist{Name: titleParts[0]}
-		title := titleParts[1]
-		releases[i] = DiscogsRelease{
+	releases := make([]DiscogsRelease, 0, len(r.Items))
+	for _, item := range r.Items {
+		if item.Type != "" && item.Type != listItemRelease && item.Type != listItemMaster {
+			continue
+		}
+		// display_title is "Artist - Title". An artist name may hold " - " too,
+		// which this can't tell apart.
+		artist, title, ok := strings.Cut(item.DisplayTitle, " - ")
+		if !ok {
+			continue
+		}
+		releases = append(releases, DiscogsRelease{
 			BasicInformation: DiscogsBasicInformation{
 				ID:      item.ID,
 				Title:   title,
-				Artists: []DiscogsArtist{artist},
+				Artists: []DiscogsArtist{{Name: artist}},
 			},
-		}
+		})
 	}
 	return releases
 }
+
+// Types of DiscogsListItem.
+const (
+	listItemRelease = "release"
+	listItemMaster  = "master"
+)
 
 type DiscogsPagination struct {
 	Page    int `json:"page"`
@@ -95,6 +109,9 @@ type DiscogsBasicInformation struct {
 
 type DiscogsArtist struct {
 	Name string `json:"name"`
+	// ANV is the artist name variation printed on this release, such as
+	// "Sisa" for Jaume Sisa. Empty when the release uses Name.
+	ANV string `json:"anv"`
 }
 
 type DiscogsFormat struct {

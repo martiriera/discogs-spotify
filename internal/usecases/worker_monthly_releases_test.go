@@ -343,7 +343,8 @@ func TestMatchAlbum(t *testing.T) {
 
 	for _, tc := range tests {
 		t.Run(tc.name, func(t *testing.T) {
-			got := matchAlbum(tc.album, tc.candidates)
+			names := namesOf(releaseOf(tc.album))
+			got := matchAlbum(&names, tc.candidates)
 			if tc.wantNil {
 				if got != nil {
 					t.Errorf("expected nil, got %+v", got)
@@ -358,6 +359,14 @@ func TestMatchAlbum(t *testing.T) {
 			}
 		})
 	}
+}
+
+// releaseOf builds the Discogs release a search for album comes from.
+func releaseOf(album entities.Album) *entities.DiscogsRelease {
+	return &entities.DiscogsRelease{BasicInformation: entities.DiscogsBasicInformation{
+		Title:   album.Title,
+		Artists: []entities.DiscogsArtist{{Name: album.Artist}},
+	}}
 }
 
 // --- WorkerMonthlyReleases.Run ---

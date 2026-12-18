@@ -4,6 +4,8 @@ import (
 	"context"
 	stderrors "errors"
 	"fmt"
+	"log"
+	"slices"
 	"strings"
 	"sync"
 	"time"
@@ -39,22 +41,18 @@ func matchSpotifyAlbums(
 	defer ticker.Stop()
 
 	for i := range releases {
-		album := getAlbumFromRelease(&releases[i])
+		release := &releases[i]
 		select {
 		case <-ctx.Done():
 			wg.Wait() // in-flight searches still use ctx; don't return before they finish
 			return nil, ctx.Err()
 		case <-ticker.C:
 			wg.Add(1)
-			go func(album entities.Album) {
+			go func() {
 				defer wg.Done()
-				items, err := spotifyService.SearchAlbum(ctx, album)
-				if err != nil {
-					resultsChan <- result{err: errors.Wrap(err, "searching album")}
-					return
-				}
-				resultsChan <- result{item: matchAlbum(album, items)}
-			}(album)
+				item, err := findSpotifyAlbum(ctx, spotifyService, release)
+				resultsChan <- result{item: item, err: err}
+			}()
 		}
 	}
 
@@ -81,75 +79,162 @@ func matchSpotifyAlbums(
 	return items, nil
 }
 
-func getAlbumFromRelease(release *entities.DiscogsRelease) entities.Album {
-	// TODO: Move this logic to domain
-	// David Bowie Hunky Dory = A Pedir De Boca = A Pedir De Boca
-	artistName := release.BasicInformation.Artists[0].Name
-	artistName = strings.TrimSpace(strings.Split(artistName, " (")[0])
-
-	titleName := release.BasicInformation.Title
-	titleName = strings.TrimSpace(strings.Split(titleName, " (")[0])
-
-	album := entities.Album{
-		Artist: artistName,
-		Title:  titleName,
-		Year:   release.BasicInformation.Year,
-	}
-	return album
-}
-
-// matchAlbum compares album name and artist from Discogs with Spotify to discard
-// unrelated albums. It returns nil when no candidate matches.
-func matchAlbum(album entities.Album, spotifyAlbums []entities.SpotifyAlbumItem) *entities.SpotifyAlbumItem {
-	inputArtist := normalizeName(album.Artist)
-	inputAlbumName := normalizeName(album.Title)
-
-	// Case 1: Exact artist and album name match
-	for i := range spotifyAlbums {
-		spotifyAlbum := &spotifyAlbums[i]
-		normalizedSpotifyAlbumName := normalizeName(spotifyAlbum.Name)
-
-		for _, artist := range spotifyAlbum.Artists {
-			normalizedSpotifyArtist := normalizeName(artist.Name)
-
-			if strings.EqualFold(normalizedSpotifyArtist, inputArtist) &&
-				strings.EqualFold(normalizedSpotifyAlbumName, inputAlbumName) {
-				return spotifyAlbum
-			}
+// findSpotifyAlbum searches Spotify for one release and returns the album that
+// matches it, or nil when none does. It tries the queries of searchPlan in
+// order and stops at the first match, so most releases cost one request.
+func findSpotifyAlbum(
+	ctx context.Context,
+	spotifyService ports.SpotifyPort,
+	release *entities.DiscogsRelease,
+) (*entities.SpotifyAlbumItem, error) {
+	names := namesOf(release)
+	for _, query := range names.searchPlan() {
+		items, err := spotifyService.SearchAlbum(ctx, query)
+		if err != nil {
+			return nil, errors.Wrap(err, "searching album")
+		}
+		if item := matchAlbum(&names, items); item != nil {
+			return item, nil
 		}
 	}
-
-	// Case 2: Artist match and at least one word album name match
-	for i := range spotifyAlbums {
-		spotifyAlbum := &spotifyAlbums[i]
-		normalizedSpotifyAlbumName := normalizeName(spotifyAlbum.Name)
-
-		for _, artist := range spotifyAlbum.Artists {
-			normalizedSpotifyArtist := normalizeName(artist.Name)
-
-			if strings.EqualFold(normalizedSpotifyArtist, inputArtist) {
-				inputWords := strings.Fields(inputAlbumName)
-				spotifyWords := strings.Fields(normalizedSpotifyAlbumName)
-
-				for _, inputWord := range inputWords {
-					for _, spotifyWord := range spotifyWords {
-						if strings.EqualFold(inputWord, spotifyWord) && len(inputWord) > 1 {
-							return spotifyAlbum
-						}
-					}
-				}
-			}
-		}
-	}
-
-	// Case 3: All other cases are considered not OK
-	return nil
+	log.Printf("no spotify album matches %q by %q", release.BasicInformation.Title, names.queryArtist)
+	return nil, nil
 }
 
-// normalizeName removes common suffixes and normalizes the artist name
-func normalizeName(name string) string {
-	name = strings.ToLower(name)
-	name = strings.Split(name, "(")[0]
-	name = strings.TrimSpace(name)
-	return name
+// searchPlan lists the searches to try for a release: the title with the
+// album and artist filters, then an alternative title (the other side of
+// "Deseo = Desire", or the A-side of a single), then the artist as this
+// release credits it ("Sisa" for Jaume Sisa), then artist and title as free
+// text, which finds names that the filters miss.
+func (n *releaseNames) searchPlan() []entities.Album {
+	if len(n.titles) == 0 || (n.queryArtist == "" && !n.various) {
+		return nil
+	}
+	plan := []entities.Album{{Artist: n.queryArtist, Title: n.titles[0]}}
+	for _, title := range n.titles[1:] {
+		// "Francis Trouble (Vol. 1)" only extends "Francis Trouble"; the strict
+		// search for the shorter title already finds it.
+		if !strings.HasPrefix(fold(title), fold(n.titles[0])) {
+			plan = append(plan, entities.Album{Artist: n.queryArtist, Title: title})
+			break
+		}
+	}
+	if n.queryANV != "" {
+		plan = append(plan, entities.Album{Artist: n.queryANV, Title: n.titles[0]})
+	}
+	return append(plan, entities.Album{Artist: n.queryArtist, Title: n.titles[0], FreeText: true})
+}
+
+// matchAlbum returns the Spotify album by the release's artist whose title is
+// most like the release's, or nil when none is alike enough. Titles are, from
+// most to least alike: the same name, the same name but for a version suffix,
+// one side of a "Flame / Spectrum" name, and a name sharing most words, the
+// larger the share the better. Ties go to the album Spotify ranked first.
+func matchAlbum(names *releaseNames, spotifyAlbums []entities.SpotifyAlbumItem) *entities.SpotifyAlbumItem {
+	var best *entities.SpotifyAlbumItem
+	bestMatch := titleMatch{}
+	for i := range spotifyAlbums {
+		album := &spotifyAlbums[i]
+		if !names.hasArtistOf(album) {
+			continue
+		}
+		if match := names.compareTitle(album.Name); match.betterThan(bestMatch) {
+			best, bestMatch = album, match
+		}
+	}
+	return best
+}
+
+func (n *releaseNames) hasArtistOf(album *entities.SpotifyAlbumItem) bool {
+	for _, artist := range album.Artists {
+		key := foldArtist(artist.Name)
+		if n.artistKeys[key] || (n.various && key == variousArtists) {
+			return true
+		}
+	}
+	return false
+}
+
+type titleLevel int
+
+const (
+	titleDifferent titleLevel = iota
+	titleClose
+	titleSide
+	titleBase
+	titleExact
+)
+
+// titleMatch says how alike two titles are. shared ranks close titles: the
+// share of the longer title's words that the shorter one holds.
+type titleMatch struct {
+	level  titleLevel
+	shared float64
+}
+
+func (m titleMatch) betterThan(other titleMatch) bool {
+	return m.level > other.level || (m.level == other.level && m.shared > other.shared)
+}
+
+// minSharedWords is the share of the longer title's words that the shorter
+// one must exceed for the two to be close. At exactly half, "Three Of A Kind"
+// would match another compilation named "Three of a Kind: Hank Locklin,
+// Sonny James, Webb Pierce".
+const minSharedWords = 0.5
+
+func (n *releaseNames) compareTitle(spotifyName string) titleMatch {
+	spotify := spotifyTitleOf(spotifyName)
+	switch {
+	case slices.Contains(n.titleKeys, spotify.full):
+		return titleMatch{level: titleExact}
+	case slices.Contains(n.titleKeys, spotify.base):
+		return titleMatch{level: titleBase}
+	case slices.ContainsFunc(spotify.sides, func(side string) bool { return slices.Contains(n.titleKeys, side) }):
+		return titleMatch{level: titleSide}
+	case n.various:
+		// Compilations share generic titles too often to accept a partial one.
+		return titleMatch{}
+	}
+	best := 0.0
+	for _, key := range n.titleKeys {
+		best = max(best, n.sharedWords(key, spotify.full), n.sharedWords(key, spotify.versionless))
+	}
+	if best > minSharedWords {
+		return titleMatch{level: titleClose, shared: best}
+	}
+	return titleMatch{}
+}
+
+// sharedWords returns the share of the longer title's words that the shorter
+// title holds, artist names left out, or 0 unless the shorter title's words
+// are all in the longer one. A word may be abbreviated ("St" for "Street").
+// "New Sounds Of Freedom" shares 4/5 with "King Jammy Presents New Sounds Of
+// Freedom"; "Chet" shares nothing with "Chet Baker Sings", whose other words
+// are the artist's.
+func (n *releaseNames) sharedWords(a, b string) float64 {
+	wordsA, wordsB := n.titleWords(a), n.titleWords(b)
+	if len(wordsA) == 0 || len(wordsB) == 0 {
+		return 0
+	}
+	if len(wordsA) > len(wordsB) {
+		wordsA, wordsB = wordsB, wordsA
+	}
+	for _, w := range wordsA {
+		if !slices.ContainsFunc(wordsB, func(other string) bool { return strings.HasPrefix(other, w) }) {
+			return 0
+		}
+	}
+	return float64(len(wordsA)) / float64(len(wordsB))
+}
+
+// titleWords lists the distinct words of a folded title that aren't part of
+// the artist's name.
+func (n *releaseNames) titleWords(s string) []string {
+	var words []string
+	for _, w := range strings.Fields(s) {
+		if !n.artistWords[w] {
+			words = appendUnique(words, w)
+		}
+	}
+	return words
 }
