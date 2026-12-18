@@ -147,10 +147,10 @@ func TestSpotifyAuthenticate_GenerateTokenFromGinWithErrorInCallback(t *testing.
 	controller := NewSpotifyAuthenticateWithConfig(mockConfig, oauthState)
 	ctx, _ := gin.CreateTestContext(httptest.NewRecorder())
 	ctx.Request = httptest.NewRequestWithContext(context.Background(), "GET", "/callback?error=access_denied", http.NoBody)
-	const expectedError = ErrErrorInCallback + ": access_denied"
+	expectedError := ErrErrorInCallback.Error() + ": access_denied"
 
 	_, err := controller.GenerateTokenFromGin(ctx)
-	if err == nil || err.Error() != expectedError {
+	if !errors.Is(err, ErrErrorInCallback) || err.Error() != expectedError {
 		t.Errorf("expected error %v, got %v", expectedError, err)
 	}
 }
@@ -162,7 +162,7 @@ func TestSpotifyAuthenticate_GenerateTokenFromGinWithNoCodeInCallback(t *testing
 	ctx.Request = httptest.NewRequestWithContext(context.Background(), "GET", "/callback?state="+oauthState, http.NoBody)
 
 	_, err := controller.GenerateTokenFromGin(ctx)
-	if err == nil || err.Error() != ErrNoCode {
+	if !errors.Is(err, ErrNoCode) {
 		t.Errorf("expected error %v, got %v", ErrNoCode, err)
 	}
 }
@@ -174,7 +174,7 @@ func TestSpotifyAuthenticate_GenerateTokenFromGinWithStateMismatch(t *testing.T)
 	ctx.Request = httptest.NewRequestWithContext(context.Background(), "GET", "/callback?code=auth_code&state=wrong_state", http.NoBody)
 
 	_, err := controller.GenerateTokenFromGin(ctx)
-	if err == nil || err.Error() != ErrRedirectStateParamMismatch {
+	if !errors.Is(err, ErrRedirectStateParamMismatch) {
 		t.Errorf("expected error %v, got %v", ErrRedirectStateParamMismatch, err)
 	}
 }

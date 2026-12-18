@@ -57,6 +57,7 @@ type SessionConfig struct {
 }
 
 type HTTPConfig struct {
+	DiscogsToken   string
 	DiscogsTimeout time.Duration
 	SpotifyTimeout time.Duration
 	RetryAttempts  int
@@ -110,6 +111,7 @@ func LoadConfig() (*Config, error) {
 			MaxAgeSec: sessionMaxAge,
 		},
 		HTTP: HTTPConfig{
+			DiscogsToken:   env.GetWithDefault("DISCOGS_TOKEN", ""),
 			DiscogsTimeout: discogsTimeout,
 			SpotifyTimeout: spotifyTimeout,
 			RetryAttempts:  retryAttempts,
@@ -137,6 +139,7 @@ func LoadWorkerConfig() (*WorkerConfig, error) {
 		ResendAPIKey:    env.GetRequired("RESEND_API_KEY"),
 		ToEmail:         env.GetRequired("TO_EMAIL"),
 		HTTP: HTTPConfig{
+			DiscogsToken:   env.GetRequired("DISCOGS_TOKEN"),
 			DiscogsTimeout: discogsTimeout,
 			SpotifyTimeout: spotifyTimeout,
 			RetryAttempts:  retryAttempts,

@@ -42,6 +42,7 @@ func matchSpotifyAlbums(
 		album := getAlbumFromRelease(&releases[i])
 		select {
 		case <-ctx.Done():
+			wg.Wait() // in-flight searches still use ctx; don't return before they finish
 			return nil, ctx.Err()
 		case <-ticker.C:
 			wg.Add(1)

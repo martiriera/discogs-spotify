@@ -29,6 +29,9 @@ func NewServer(
 	session ports.SessionPort,
 ) *Server {
 	s := &Server{Engine: gin.Default()}
+	// Make gin.Context's Done/Err/Deadline/Value follow the request context, so a
+	// client disconnect cancels the work the use cases do with the gin.Context.
+	s.ContextWithFallback = true
 
 	tmpl := template.Must(template.ParseFS(templateFS, "templates/*.html"))
 

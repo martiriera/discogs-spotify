@@ -96,7 +96,7 @@ func TestAcceptance(t *testing.T) {
 		server.ServeHTTP(response, request)
 
 		assertResponseStatus(t, response.Code, 400)
-		assertResponseBody(t, response.Body.String(), "{\"error\":\"invalid input error\"}")
+		assertErrorBody(t, response, msgMissingDiscogsURL)
 	})
 
 	t.Run("api playlist post 500 discogs error", func(t *testing.T) {

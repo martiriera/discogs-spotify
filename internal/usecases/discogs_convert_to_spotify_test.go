@@ -1,6 +1,8 @@
 package usecases
 
 import (
+	"context"
+	"errors"
 	"testing"
 	"time"
 
@@ -33,5 +35,46 @@ func BenchmarkGetAlbumUris(b *testing.B) {
 		}
 		elapsed := time.Since(start).Seconds()
 		b.Logf("Iteration %d took %f seconds", i, elapsed)
+	}
+}
+
+// blockingSpotifyMock blocks SearchAlbum until release is closed.
+type blockingSpotifyMock struct {
+	errorSpotifyMock
+	started chan struct{}
+	release chan struct{}
+}
+
+func (m *blockingSpotifyMock) SearchAlbum(_ context.Context, _ entities.Album) ([]entities.SpotifyAlbumItem, error) {
+	m.started <- struct{}{}
+	<-m.release
+	return nil, nil
+}
+
+// After cancellation, searches already started still hold the caller's context
+// (a pooled *gin.Context in the web flow), so the call must not return before they finish.
+func TestGetSpotifyAlbumIDsWaitsForInFlightSearchesOnCancel(t *testing.T) {
+	mock := &blockingSpotifyMock{started: make(chan struct{}, 2), release: make(chan struct{})}
+	converter := NewDiscogsConvertToSpotify(mock)
+	ctx, cancel := context.WithCancel(context.Background())
+
+	done := make(chan error, 1)
+	go func() {
+		_, err := converter.getSpotifyAlbumIDs(ctx, entities.MotherTwoDiscogsAlbums())
+		done <- err
+	}()
+
+	<-mock.started
+	cancel()
+
+	select {
+	case err := <-done:
+		t.Fatalf("returned (err: %v) while a search was still in flight", err)
+	case <-time.After(300 * time.Millisecond):
+	}
+
+	close(mock.release)
+	if err := <-done; !errors.Is(err, context.Canceled) {
+		t.Errorf("got %v, want context.Canceled", err)
 	}
 }

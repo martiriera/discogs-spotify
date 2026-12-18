@@ -1,8 +1,6 @@
 package server
 
 import (
-	"net/http"
-
 	"github.com/gin-gonic/gin"
 
 	"github.com/martiriera/discogs-spotify/internal/infrastructure/session"
@@ -19,8 +17,7 @@ func authUserMiddleware(uc usecases.GetSpotifyUser) gin.HandlerFunc {
 		userID, err := uc.GetUserID(ctx)
 
 		if err != nil || userID == "" {
-			ctx.Redirect(http.StatusFound, "/auth/login")
-			ctx.Abort()
+			redirectToLogin(ctx)
 			return
 		}
 

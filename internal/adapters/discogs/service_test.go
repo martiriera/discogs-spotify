@@ -3,6 +3,7 @@ package discogs
 import (
 	"bytes"
 	"context"
+	"errors"
 	"io"
 	"net/http"
 	"testing"
@@ -209,6 +210,19 @@ func TestDiscogsServiceUnauthorized(t *testing.T) {
 	_, err := service.GetCollectionReleases(context.Background(), "digger")
 	if err == nil {
 		t.Errorf("error is nil")
+	}
+}
+
+func TestDiscogsServiceNotFound(t *testing.T) {
+	stubResponse := &http.Response{
+		StatusCode: 404,
+		Body:       io.NopCloser(bytes.NewBufferString(`{"message": "The requested resource was not found."}`)),
+	}
+	stubClient := &StubDiscogsHTTPClient{Responses: []http.Response{*stubResponse}}
+	service := NewHTTPService(stubClient)
+	_, err := service.GetCollectionReleases(context.Background(), "nobody")
+	if !errors.Is(err, ErrNotFound) {
+		t.Errorf("got %v, want %v", err, ErrNotFound)
 	}
 }
 

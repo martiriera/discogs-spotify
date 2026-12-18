@@ -1,6 +1,7 @@
 package server
 
 import (
+	"errors"
 	"log"
 	"net/http"
 	"net/url"
@@ -37,13 +38,19 @@ func (router *AuthRouter) handleLogin(ctx *gin.Context) {
 
 func (router *AuthRouter) handleLoginCallback(ctx *gin.Context) {
 	token, err := router.oauthController.GenerateTokenFromGin(ctx)
+	if errors.Is(err, usecases.ErrErrorInCallback) {
+		// The user declined (or Spotify aborted) the login: back to the start page.
+		log.Printf("spotify login not completed: %v", err)
+		ctx.Redirect(http.StatusFound, "/")
+		return
+	}
 	if err != nil {
-		handleError(ctx, err, http.StatusInternalServerError)
+		handleError(ctx, err)
 		return
 	}
 	err = router.oauthController.StoreToken(ctx, router.session, token)
 	if err != nil {
-		handleError(ctx, err, http.StatusInternalServerError)
+		handleError(ctx, err)
 		return
 	}
 	ctx.Redirect(http.StatusTemporaryRedirect, "/home")

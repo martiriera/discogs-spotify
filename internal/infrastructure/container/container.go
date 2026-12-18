@@ -51,6 +51,7 @@ func (c *Container) initServices() {
 		c.Config.HTTP.DiscogsTimeout,
 		c.Config.HTTP.RetryAttempts,
 		c.Config.HTTP.RetryDelay,
+		c.Config.HTTP.DiscogsToken,
 	)
 
 	spotifyClient := c.HTTPClientFactory.CreateSpotifyClient(

@@ -23,6 +23,7 @@ jobs:
           docker run --rm
           -e ENV="${{ vars.ENV }}"
           -e DISCOGS_URL="${{ vars.DISCOGS_URL }}"
+          -e DISCOGS_TOKEN="${{ secrets.DISCOGS_TOKEN }}"
           -e SPOTIFY_CLIENT_ID="${{ secrets.SPOTIFY_CLIENT_ID }}"
           -e SPOTIFY_CLIENT_SECRET="${{ secrets.SPOTIFY_CLIENT_SECRET }}"
           -e RESEND_API_KEY="${{ secrets.RESEND_API_KEY }}"

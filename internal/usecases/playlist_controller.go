@@ -11,6 +11,9 @@ import (
 	"github.com/martiriera/discogs-spotify/internal/core/ports"
 )
 
+// ErrNoReleases means the Discogs collection, wantlist or list has no releases.
+var ErrNoReleases = errors.New("no releases found on Discogs")
+
 type Controller struct {
 	importer  *DiscogsProcessURL
 	builder   *SpotifyCreatePlaylist
@@ -41,7 +44,7 @@ func (c *Controller) CreatePlaylist(ctx context.Context, discogsURL string) (*en
 	}
 
 	if len(releases) == 0 {
-		return nil, errors.New("no releases found on Discogs list")
+		return nil, ErrNoReleases
 	}
 
 	// process album IDs
