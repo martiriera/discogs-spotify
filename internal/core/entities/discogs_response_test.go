@@ -69,6 +69,26 @@ func TestDiscogsListResponse_GetReleases(t *testing.T) {
 			},
 		},
 		{
+			name: "skips artists, labels and titles without an artist",
+			response: DiscogsListResponse{
+				Items: []DiscogsListItem{
+					{Type: "artist", DisplayTitle: "Nirvana", ID: 1},
+					{Type: "label", DisplayTitle: "Sub Pop", ID: 2},
+					{Type: "release", DisplayTitle: "No artist", ID: 3},
+					{Type: "master", DisplayTitle: "Nirvana - Bleach", ID: 4},
+				},
+			},
+			want: []DiscogsRelease{
+				{
+					BasicInformation: DiscogsBasicInformation{
+						ID:      4,
+						Title:   "Bleach",
+						Artists: []DiscogsArtist{{Name: "Nirvana"}},
+					},
+				},
+			},
+		},
+		{
 			name: "empty items",
 			response: DiscogsListResponse{
 				Items: []DiscogsListItem{},
