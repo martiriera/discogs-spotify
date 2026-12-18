@@ -29,7 +29,9 @@ func (*HTTPClientFactory) CreateClient(timeout time.Duration, retryAttempts int,
 // CreateDiscogsClient returns a client for the Discogs API. Discogs requires
 // authentication on every endpoint, so token (a personal access token) is
 // sent on each request when set.
-func (f *HTTPClientFactory) CreateDiscogsClient(timeout time.Duration, retryAttempts int, retryDelay time.Duration, token string) HTTPClient {
+func (f *HTTPClientFactory) CreateDiscogsClient(
+	timeout time.Duration, retryAttempts int, retryDelay time.Duration, token string,
+) HTTPClient {
 	client := f.CreateClient(timeout, retryAttempts, retryDelay)
 
 	transport := client.(*http.Client).Transport

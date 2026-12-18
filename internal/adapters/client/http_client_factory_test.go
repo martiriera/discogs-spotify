@@ -20,14 +20,14 @@ func TestDiscogsClientHeaders(t *testing.T) {
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			var gotAuth, gotUA string
-			srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			srv := httptest.NewServer(http.HandlerFunc(func(_ http.ResponseWriter, r *http.Request) {
 				gotAuth = r.Header.Get("Authorization")
 				gotUA = r.Header.Get("User-Agent")
 			}))
 			defer srv.Close()
 
 			c := NewHTTPClientFactory().CreateDiscogsClient(time.Second, 0, time.Millisecond, tt.token)
-			req, _ := http.NewRequest(http.MethodGet, srv.URL, http.NoBody)
+			req, _ := http.NewRequestWithContext(t.Context(), http.MethodGet, srv.URL, http.NoBody)
 			resp, err := c.Do(req)
 			if err != nil {
 				t.Fatalf("request failed: %v", err)
